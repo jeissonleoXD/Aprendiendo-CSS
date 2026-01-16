@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Variables (Custom Properties)</title>
+
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ======================================================
+         ENCABEZADO PRINCIPAL
+         ====================================================== -->
+    <header>
+      <h1>CSS Variables (Custom Properties)</h1>
+      <p>Define valores reutilizables y crea temas de color fácilmente.</p>
+    </header>
+
+    <main>
+      <!-- ======================================================
+           SECCIÓN INTRODUCTORIA
+           ====================================================== -->
+      <section class="intro">
+        <h2>¿Qué son las variables CSS?</h2>
+        <p>
+          Las variables (o <em>custom properties</em>) permiten almacenar
+          valores como colores, tamaños o fuentes bajo un nombre reutilizable.
+          Se definen con <code>--nombre</code> y se utilizan con
+          <code>var(--nombre)</code>.
+        </p>
+      </section>
+
+      <!-- ======================================================
+           TARJETAS DE COLORES
+           ====================================================== -->
+      <section class="cards-container">
+        <div class="color-card card-primary">🎨 Primary color</div>
+        <div class="color-card card-secondary">🌈 Secondary color</div>
+        <div class="color-card card-accent">⚡ Accent color</div>
+      </section>
+
+      <!-- ======================================================
+           CAMBIO DE TEMA
+           ====================================================== -->
+      <section class="theme-switcher">
+        <h2>Dynamic themes</h2>
+        <p>
+          Las variables CSS permiten cambiar entre temas claros y oscuros sin
+          duplicar estilos.
+        </p>
+
+        <div class="theme-actions">
+          <button id="lightThemeBtn">☀️ Tema Claro</button>
+          <button id="darkThemeBtn">🌙 Tema Oscuro</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================================================
+         PIE DE PÁGINA
+         ====================================================== -->
+    <footer>
+      <p>Hecho con ❤️ para dominar las variables CSS y el diseño escalable.</p>
+    </footer>
+
+    <!-- ======================================================
+         JAVASCRIPT: CAMBIO DINÁMICO DE TEMA
+         ====================================================== -->
+    <script>
+      // Referencia al elemento raíz del documento
+      const root = document.documentElement;
+
+      // Activación del tema claro
+      document.getElementById("lightThemeBtn").onclick = () => {
+        root.style.setProperty("--background-color", "#fafafa");
+        root.style.setProperty("--text-color", "#222");
+        root.style.setProperty("--primary-color", "#1976d2");
+        root.style.setProperty("--secondary-color", "#64b5f6");
+        root.style.setProperty("--accent-color", "#fdd835");
+      };
+
+      // Activación del tema oscuro
+      document.getElementById("darkThemeBtn").onclick = () => {
+        root.style.setProperty("--background-color", "#121212");
+        root.style.setProperty("--text-color", "#f5f5f5");
+        root.style.setProperty("--primary-color", "#90caf9");
+        root.style.setProperty("--secondary-color", "#42a5f5");
+        root.style.setProperty("--accent-color", "#ffb300");
+      };
+    </script>
+  </body>
+</html>

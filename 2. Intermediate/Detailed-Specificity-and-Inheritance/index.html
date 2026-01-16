@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Especificidad y Herencia en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Especificidad y Herencia en CSS</h1>
+      <p>
+        Aprende cómo el navegador decide qué estilos aplicar y cómo se heredan
+        las propiedades.
+      </p>
+    </header>
+
+    <main>
+      <section class="content">
+        <h2>Ejemplo de herencia</h2>
+        <div class="inheritance-demo">
+          <p>Este texto hereda el color del contenedor padre.</p>
+          <p class="highlight">Pero este tiene su propio color definido.</p>
+        </div>
+      </section>
+
+      <section class="content">
+        <h2>Ejemplo de especificidad</h2>
+        <p id="texto">
+          Este párrafo tiene múltiples reglas aplicadas. ¿Cuál gana?
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Hecho con ❤️ para entender la especificidad y herencia en CSS.</p>
+    </footer>
+  </body>
+</html>

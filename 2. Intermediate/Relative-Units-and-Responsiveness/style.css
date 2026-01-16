@@ -1,0 +1,129 @@
+/* ===== RESET Y CONFIGURACIÓN GLOBAL ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px; /* Tamaño base para usar rem */
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f3f4f6;
+  margin: 0;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ===== ENCABEZADO ===== */
+header {
+  text-align: center;
+  background-color: #3949ab;
+  color: white;
+  padding: 3vh 2vw;
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+main {
+  padding: 2rem;
+}
+
+section {
+  background-color: #fff;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  padding: 2em;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== 1️⃣ PORCENTAJES ===== */
+.container {
+  background-color: #e3f2fd;
+  border: 2px dashed #2196f3;
+  min-height: 150px;
+  padding: 10px;
+}
+
+.box {
+  background-color: #64b5f6;
+  color: white;
+  text-align: center;
+  line-height: 50px;
+  margin: 5px 0;
+  border-radius: 5px;
+}
+
+.box-half {
+  width: 50%;
+}
+
+.box-quarter {
+  width: 25%;
+}
+
+/* 🔽 AJUSTE RESPONSIVE PARA MÓVILES */
+@media (max-width: 480px) {
+  .box-quarter {
+    width: 40%;
+  }
+}
+
+/* ===== 2️⃣ VW y VH ===== */
+.banner {
+  background-color: #26a69a;
+  color: white;
+  text-align: center;
+  width: 50vw;
+  height: 30vh;
+  margin: 0 auto;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== 3️⃣ EM y REM ===== */
+.text-example {
+  border-left: 4px solid #ffb300;
+  padding-left: 1em;
+  margin-top: 1em;
+}
+
+.text-em {
+  font-size: 2em;
+  color: #fb8c00;
+}
+
+.text-rem {
+  font-size: 2rem;
+  color: #f4511e;
+}
+
+/* ===== 4️⃣ COMBINACIÓN ADAPTABLE ===== */
+.card {
+  background-color: #c5e1a5;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2em;
+  font-size: 1.2rem;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+  text-align: center;
+  background-color: #eeeeee;
+  padding: 15px;
+  font-style: italic;
+  color: #555;
+}

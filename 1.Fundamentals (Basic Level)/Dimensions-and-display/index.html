@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dimensiones y Visualización en CSS</title>
+    <!-- Enlace a la hoja de estilos externa -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="main-title">Dimensiones y Visualización en CSS</h1>
+      <p class="intro">
+        En este ejemplo aprenderás a controlar el
+        <strong>ancho (width)</strong>, <strong>alto (height)</strong> y el
+        <strong>tipo de visualización</strong> de los elementos HTML. También
+        veremos cómo <em>ocultar o mostrar</em> elementos con las propiedades
+        <code>display</code> y <code>visibility</code>.
+      </p>
+    </header>
+
+    <main>
+      <section>
+        <h2>1️⃣ Establecer dimensiones (width y height)</h2>
+        <p>
+          Podemos definir el tamaño de un elemento usando
+          <code>width</code> (ancho) y <code>height</code> (alto). A
+          continuación, cada caja tiene un tamaño fijo definido en píxeles.
+        </p>
+
+        <div class="box width-fixed">Caja con ancho fijo (200px)</div>
+        <div class="box width-percent">
+          Caja con ancho al 50% del contenedor
+        </div>
+      </section>
+
+      <section>
+        <h2>2️⃣ Tipos de visualización con <code>display</code></h2>
+        <p>
+          La propiedad <code>display</code> controla cómo se comporta un
+          elemento en el flujo de la página. Los valores más comunes son:
+        </p>
+
+        <ul>
+          <li>
+            <strong>block</strong>: el elemento ocupa todo el ancho disponible y
+            comienza en una nueva línea.
+          </li>
+          <li>
+            <strong>inline</strong>: el elemento se mantiene en línea con otros
+            (como palabras o enlaces).
+          </li>
+          <li>
+            <strong>inline-block</strong>: mezcla ambos comportamientos: ocupa
+            solo su contenido, pero respeta ancho y alto.
+          </li>
+        </ul>
+
+        <div class="display-container">
+          <div class="box display-block">Display: block</div>
+          <span class="box display-inline">Display: inline</span>
+          <span class="box display-inline-block">Display: inline-block</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>3️⃣ Ocultar elementos y controlar visibilidad</h2>
+        <p>Para ocultar elementos tenemos dos formas:</p>
+        <ul>
+          <li>
+            <strong>display: none;</strong> → El elemento desaparece por
+            completo del diseño.
+          </li>
+          <li>
+            <strong>visibility: hidden;</strong> → El elemento se oculta, pero
+            conserva su espacio.
+          </li>
+        </ul>
+
+        <div class="visibility-container">
+          <div class="box is-visible">Visible (normal)</div>
+          <div class="box is-hidden-display">Oculto con display: none;</div>
+          <div class="box is-hidden-visibility">
+            Oculto con visibility: hidden;
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Hecho con ❤️ para aprender sobre dimensiones y visualización en CSS.
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Container Queries Avanzadas en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Container Queries — Diseño Modular Avanzado</h1>
+      <p>
+        Estilos que responden al tamaño del contenedor, no del viewport.
+        Adaptabilidad real, moderna y profesional.
+      </p>
+    </header>
+
+    <main>
+      <section class="grid-tarjetas">
+        <!-- Cada tarjeta envuelta en su propio contenedor -->
+        <div class="card-container">
+          <article class="card">
+            <img src="https://picsum.photos/800/500?random=1" alt="Ejemplo 1" />
+            <div class="info">
+              <h2>Diseño Modular</h2>
+              <p>
+                Las tarjetas se adaptan automáticamente según el ancho de su
+                contenedor. No importa si están en un grid pequeño o en pantalla
+                completa.
+              </p>
+              <button>Leer más</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="card-container">
+          <article class="card">
+            <img src="https://picsum.photos/800/500?random=2" alt="Ejemplo 2" />
+            <div class="info">
+              <h2>Container Queries</h2>
+              <p>
+                Los estilos cambian dinámicamente gracias a los contenedores
+                configurados con <code>container-type</code>.
+              </p>
+              <button>Explorar</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="card-container">
+          <article class="card">
+            <img src="https://picsum.photos/800/500?random=3" alt="Ejemplo 3" />
+            <div class="info">
+              <h2>Adaptación Perfecta</h2>
+              <p>
+                Este sistema logra un diseño fluido, sin "saltos" ni ajustes
+                manuales en breakpoints globales.
+              </p>
+              <button>Ver más</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="demo-contenedores">
+        <h2>Ejemplo de Comportamiento Modular</h2>
+        <p>
+          Observa cómo el mismo componente cambia su diseño dentro de
+          contenedores de diferentes tamaños:
+        </p>
+
+        <div class="wrapper small">
+          <div class="card">
+            <h3>Contenedor Pequeño</h3>
+            <p>Compacto, texto reducido y disposición vertical.</p>
+          </div>
+        </div>
+
+        <div class="wrapper medium">
+          <div class="card">
+            <h3>Contenedor Mediano</h3>
+            <p>Transición fluida, estructura más abierta y equilibrada.</p>
+          </div>
+        </div>
+
+        <div class="wrapper large">
+          <div class="card">
+            <h3>Contenedor Grande</h3>
+            <p>
+              Layout espacioso, tipografía amplia y mayor separación entre
+              elementos.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Hecho con 🧠 y 💙 para dominar el CSS del futuro — Container Queries,
+        layouts modulares y diseño adaptativo total.
+      </p>
+    </footer>
+  </body>
+</html>

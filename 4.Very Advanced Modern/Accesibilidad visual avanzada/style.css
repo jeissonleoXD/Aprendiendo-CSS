@@ -1,0 +1,152 @@
+/* ==========================================================
+   VARIABLES Y BASE
+   ========================================================== */
+:root {
+  --color-fondo: #f8fafc;
+  --color-texto: #1e293b;
+  --color-acento: #2563eb;
+  --color-acento-claro: #3b82f6;
+  --color-borde: rgba(0, 0, 0, 0.08);
+  --trans: all 0.4s ease;
+  --radio: 1rem;
+  --sombra: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --vidrio: rgba(255, 255, 255, 0.6);
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* ==========================================================
+   BASE GENERAL
+   ========================================================== */
+body {
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  margin: 0;
+  transition: var(--trans);
+}
+
+header {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  background: linear-gradient(
+    135deg,
+    var(--color-acento),
+    var(--color-acento-claro)
+  );
+  color: white;
+  border-radius: 0 0 var(--radio) var(--radio);
+}
+
+header h1 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  margin-bottom: 0.5rem;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+.tarjeta {
+  background: var(--vidrio);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  max-width: 400px;
+  padding: 2rem;
+  text-align: center;
+  transition: var(--trans);
+}
+
+.tarjeta h2 {
+  color: var(--color-acento);
+  margin-bottom: 1rem;
+}
+
+.boton {
+  background: var(--color-acento);
+  color: white;
+  border: none;
+  padding: 0.9rem 1.5rem;
+  border-radius: var(--radio);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.boton:hover {
+  transform: scale(1.1);
+}
+
+/* ==========================================================
+   ACCESIBILIDAD VISUAL AVANZADA
+   ========================================================== */
+
+/* 🌓 prefers-color-scheme: adapta al modo oscuro o claro */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-fondo: #0f172a;
+    --color-texto: #f1f5f9;
+    --color-acento: #38bdf8;
+    --color-acento-claro: #60a5fa;
+    --vidrio: rgba(30, 41, 59, 0.7);
+  }
+
+  body {
+    background: var(--color-fondo);
+    color: var(--color-texto);
+  }
+
+  .tarjeta {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  }
+
+  footer {
+    background: #1e293b;
+  }
+}
+
+/* 🚫 prefers-reduced-motion: desactiva animaciones si el usuario prefiere menos movimiento */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* 🌫 prefers-reduced-transparency: elimina fondos translúcidos */
+@media (prefers-reduced-transparency: reduce) {
+  .tarjeta {
+    background: white !important;
+    backdrop-filter: none !important;
+  }
+}
+
+/* 🖍 forced-colors: modo alto contraste (Windows u otros entornos) */
+@media (forced-colors: active) {
+  * {
+    forced-color-adjust: none;
+    background: Canvas;
+    color: CanvasText;
+    border-color: CanvasText;
+  }
+
+  .boton {
+    background: Highlight;
+    color: HighlightText;
+  }
+}
+
+/* ==========================================================
+   FOOTER
+   ========================================================== */
+footer {
+  background: #1e1b4b;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: var(--radio) var(--radio) 0 0;
+  font-size: 0.9rem;
+}

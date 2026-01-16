@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Propiedades Lógicas en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Propiedades Lógicas: CSS Internacional</h1>
+      <p>
+        Diseños que se adaptan automáticamente al flujo de texto (LTR / RTL).
+      </p>
+    </header>
+
+    <main>
+      <section class="demo">
+        <h2>Ejemplo básico</h2>
+        <div class="card">
+          <h3>Título del Contenedor</h3>
+          <p>
+            Este bloque usa márgenes y padding lógicos para mantenerse
+            consistente en todos los idiomas.
+          </p>
+        </div>
+      </section>
+
+      <section class="demo">
+        <h2>Layout adaptable con propiedades lógicas</h2>
+        <div class="layout">
+          <aside class="sidebar">Menú lateral</aside>
+          <article class="contenido">
+            <h3>Contenido principal</h3>
+            <p>
+              Observa cómo el diseño se invierte automáticamente si el idioma
+              usa escritura RTL (derecha a izquierda).
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="switch">
+        <h2>Probar direcciones</h2>
+        <button id="ltr">← Escritura LTR</button>
+        <button id="rtl">→ Escritura RTL</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>Hecho con 🌐 para un CSS verdaderamente internacional y adaptable.</p>
+    </footer>
+
+    <script>
+      // Cambiar la dirección de escritura dinámicamente
+      const html = document.documentElement;
+      document.getElementById("ltr").onclick = () =>
+        html.setAttribute("dir", "ltr");
+      document.getElementById("rtl").onclick = () =>
+        html.setAttribute("dir", "rtl");
+    </script>
+  </body>
+</html>

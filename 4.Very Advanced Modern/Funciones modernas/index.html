@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Funciones Modernas en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Funciones Modernas en CSS: min(), max(), clamp(), steps()</h1>
+      <p>
+        Control total sobre tamaños, proporciones y animaciones sin necesidad de
+        JavaScript.
+      </p>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h2>¿Por qué usar funciones modernas?</h2>
+        <p>
+          Estas funciones permiten definir valores
+          <strong>dinámicos, adaptativos y escalables</strong>. Son ideales para
+          ajustar tamaños de texto, anchos de contenedor o velocidades de
+          animación según el contexto o el tamaño de pantalla.
+        </p>
+      </section>
+
+      <section class="funciones">
+        <h2>Ejemplos visuales</h2>
+        <div class="tarjeta">
+          <h3><code>clamp()</code> — Escalado fluido controlado</h3>
+          <p>
+            El tamaño del texto cambia automáticamente según el ancho de
+            pantalla, pero siempre dentro de límites definidos.
+          </p>
+          <div class="texto-clamp">Texto fluido con clamp()</div>
+        </div>
+
+        <div class="tarjeta">
+          <h3>
+            <code>min()</code> y <code>max()</code> — Tamaños inteligentes
+          </h3>
+          <p>
+            Ajustan dimensiones en función del espacio disponible:
+            <strong>min()</strong> elige el valor más pequeño,
+            <strong>max()</strong> el más grande.
+          </p>
+          <div class="caja-minmax">Caja adaptable</div>
+        </div>
+
+        <div class="tarjeta">
+          <h3><code>steps()</code> — Animaciones con saltos</h3>
+          <p>
+            Produce animaciones con pasos definidos (sin suavizado), útil para
+            <strong>efectos tipo sprite, contadores o indicadores LED.</strong>
+          </p>
+          <div class="barra-animada"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Hecho con ⚙️ para dominar las funciones modernas del CSS profesional.
+      </p>
+    </footer>
+  </body>
+</html>

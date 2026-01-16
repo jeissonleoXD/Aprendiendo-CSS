@@ -1,0 +1,153 @@
+/* ==========================================================
+   VARIABLES Y BASE
+   ========================================================== */
+:root {
+  --color-primario: #2563eb;
+  --color-fondo: #f9fafb;
+  --color-texto: #1e293b;
+  --sombra: 0 6px 18px rgba(0, 0, 0, 0.08);
+  --fuente: "Inter", system-ui, sans-serif;
+  --radio: 12px;
+  --trans: all 0.3s ease;
+}
+
+body {
+  margin: 0;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: var(--fuente);
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* ==========================================================
+   CABECERA Y PIE (pantalla)
+   ========================================================== */
+header {
+  background: linear-gradient(135deg, var(--color-primario), #60a5fa);
+  color: white;
+  text-align: center;
+  padding: 3rem 1rem;
+  border-radius: 0 0 var(--radio) var(--radio);
+  box-shadow: var(--sombra);
+}
+
+header h1 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  margin-bottom: 0.5rem;
+}
+
+header button {
+  background: white;
+  color: var(--color-primario);
+  border: none;
+  padding: 0.8rem 1.4rem;
+  border-radius: var(--radio);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--trans);
+}
+
+header button:hover {
+  background: #f0f9ff;
+}
+
+footer {
+  background: #1e1b4b;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  border-radius: var(--radio) var(--radio) 0 0;
+  margin-top: 3rem;
+}
+
+/* ==========================================================
+   CONTENIDO
+   ========================================================== */
+main {
+  max-width: 900px;
+  margin: 3rem auto;
+  background: white;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 2rem;
+}
+
+h2,
+h3 {
+  color: var(--color-primario);
+}
+
+img {
+  max-width: 100%;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  display: block;
+  margin: 1rem auto;
+}
+
+/* ==========================================================
+   ESTILOS PARA IMPRESIÓN 100% COMPATIBLES
+   ========================================================== */
+@media print {
+  /* 🔹 Página limpia */
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 12pt;
+    margin: 0;
+  }
+
+  /* 🔹 Ocultar elementos no necesarios */
+  .no-print,
+  button,
+  header,
+  footer {
+    display: none !important;
+  }
+
+  /* 🔹 Ajuste de contenido */
+  main {
+    box-shadow: none !important;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* 🔹 Tipografía y colores sobrios */
+  h2,
+  h3 {
+    color: black;
+    border-bottom: 1px solid #333;
+    padding-bottom: 0.2rem;
+  }
+
+  img {
+    box-shadow: none !important;
+    border: 1px solid #ccc;
+  }
+
+  /* 🔹 Márgenes de la hoja */
+  @page {
+    size: A4;
+    margin: 2cm;
+  }
+
+  /* 🔹 Numeración automática de páginas */
+  body::after {
+    content: "Página " counter(page) " de " counter(pages);
+    position: fixed;
+    bottom: 0.8cm;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 10pt;
+    color: #555;
+  }
+
+  /* 🔹 Mostrar URLs de los enlaces */
+  a::after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+  }
+}

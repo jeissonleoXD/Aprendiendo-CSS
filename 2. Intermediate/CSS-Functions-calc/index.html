@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Uso de la función calc() en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Encabezado principal -->
+    <header>
+      <h1>Funciones en CSS: <code>calc()</code></h1>
+      <p>
+        Aprende a combinar diferentes unidades y valores en una sola propiedad
+        para lograr estilos más flexibles.
+      </p>
+    </header>
+
+    <main>
+      <!-- ===== 1️⃣ ANCHO FLEXIBLE ===== -->
+      <section>
+        <h2>1️⃣ Ancho flexible con <code>calc()</code></h2>
+        <p>
+          La función <code>calc()</code> permite restar, sumar, multiplicar o
+          dividir unidades diferentes. En este caso, el ancho de la caja es
+          <code>calc(100% - 60px)</code>, lo que deja márgenes dinámicos a los
+          lados.
+        </p>
+
+        <div class="box width-responsive">Caja flexible 🔄</div>
+      </section>
+
+      <!-- ===== 2️⃣ ALTURA ADAPTATIVA ===== -->
+      <section>
+        <h2>
+          2️⃣ Altura adaptativa combinando <code>vh</code> y <code>px</code>
+        </h2>
+        <p>
+          En este ejemplo, la altura se calcula con
+          <code>calc(50vh - 40px)</code>, adaptándose al tamaño de la ventana.
+        </p>
+
+        <div class="box height-adaptive">Caja adaptable 📏</div>
+      </section>
+
+      <!-- ===== 3️⃣ TEXTO DINÁMICO ===== -->
+      <section>
+        <h2>3️⃣ Tamaños y márgenes con <code>calc()</code></h2>
+        <p>
+          Podemos usar <code>calc()</code> para ajustar márgenes, tamaños de
+          texto o cualquier propiedad numérica.
+        </p>
+
+        <div class="dynamic-text">
+          <p>
+            Este texto usa <code>font-size: calc(1rem + 0.5vw)</code> para
+            adaptarse al ancho de la pantalla. 🧠
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== 4️⃣ COMBINACIÓN DE UNIDADES ===== -->
+      <section>
+        <h2>4️⃣ Combinando diferentes unidades</h2>
+        <p>
+          En este contenedor, se combina <code>%</code>, <code>em</code> y
+          <code>px</code> para lograr un diseño balanceado.
+        </p>
+
+        <div class="combined-container">
+          <div class="block">Bloque adaptable 🌈</div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+      <p>Hecho con ❤️ para aprender sobre la función calc() en CSS.</p>
+    </footer>
+  </body>
+</html>

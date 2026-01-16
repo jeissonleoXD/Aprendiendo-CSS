@@ -1,0 +1,68 @@
+/* ===== Estilos generales ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f9fafc;
+  margin: 0;
+  padding: 0;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* ===== Selector por id ===== */
+#main-title {
+  background-color: #4a3cda;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* ===== Estilos básicos de estructura ===== */
+header,
+main,
+footer {
+  width: 80%;
+  margin: auto;
+  max-width: 900px;
+}
+
+header .intro {
+  background-color: #eef2ff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+/* ===== Ejemplo del Modelo de Caja ===== */
+.box-model-example {
+  background-color: #fff;
+  color: #222;
+  padding: 30px; /* 🟡 Espacio interno (padding) */
+  border: 8px solid #2b6cb0; /* 🔵 Borde azul */
+  margin: 40px; /* 🟢 Espacio externo (margen) */
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Para que se vea el área de margin ===== */
+body {
+  background-color: #c7f9cc; /* Verde claro para representar el margen externo */
+}
+
+/* ===== Texto explicativo ===== */
+ul {
+  background-color: #f8f9fa;
+  padding: 10px;
+  padding-left: 30px;
+  border-radius: 5px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  background-color: #e3e3e3;
+  color: #444;
+  border-radius: 10px;
+  border-top: 2px solid #ccc;
+}

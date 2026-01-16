@@ -1,0 +1,136 @@
+/* ==========================================================
+   CONFIGURACIÓN GLOBAL
+   ========================================================== */
+:root {
+  --fondo: #f8fafc;
+  --primario: #2563eb;
+  --secundario: #60a5fa;
+  --texto: #1e293b;
+  --radio: 16px;
+  --sombra: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --trans: all 0.35s ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  margin: 0;
+  line-height: 1.6;
+  font-size: clamp(0.95rem, 1vw + 0.4rem, 1.1rem);
+}
+
+header {
+  text-align: center;
+  padding-block: 3rem;
+  background: linear-gradient(135deg, var(--primario), var(--secundario));
+  color: white;
+  border-radius: 0 0 var(--radio) var(--radio);
+  box-shadow: var(--sombra);
+}
+
+main {
+  max-inline-size: 1200px;
+  margin-inline: auto;
+  padding-block: 3rem;
+  padding-inline: 1.5rem;
+}
+
+h2 {
+  text-align: center;
+  margin-block: 2rem 1rem;
+}
+
+/* ==========================================================
+   DEMOSTRACIÓN DE TARJETAS CON DIFERENTES ASPECT RATIOS
+   ========================================================== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 2rem;
+  margin-block: 3rem;
+}
+
+.card {
+  position: relative;
+  background: white;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: var(--primario);
+  transition: var(--trans);
+  overflow: hidden;
+}
+
+.card:hover {
+  background: #eff6ff;
+  transform: scale(1.03);
+}
+
+/* Relaciones de aspecto */
+.ratio-1-1 {
+  aspect-ratio: 1 / 1;
+} /* Cuadrado perfecto */
+.ratio-16-9 {
+  aspect-ratio: 16 / 9;
+} /* Pantalla ancha (video) */
+.ratio-4-3 {
+  aspect-ratio: 4 / 3;
+} /* Televisión clásica */
+.ratio-3-2 {
+  aspect-ratio: 3 / 2;
+} /* Fotografía estándar */
+.ratio-21-9 {
+  aspect-ratio: 21 / 9;
+} /* Ultra wide */
+
+.card span {
+  font-size: 1.4rem;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radio);
+  backdrop-filter: blur(8px);
+}
+
+/* ==========================================================
+   VIDEO EMBED RESPONSIVE
+   ========================================================== */
+.video-container {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  margin-block: 2rem;
+}
+
+.video-container iframe {
+  inline-size: 100%;
+  block-size: 100%;
+  border: none;
+}
+
+/* ==========================================================
+   RESPONSIVE
+   ========================================================== */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}
+
+/* ==========================================================
+   PIE DE PÁGINA
+   ========================================================== */
+footer {
+  text-align: center;
+  background: #e0e7ff;
+  padding-block: 2rem;
+  border-radius: var(--radio) var(--radio) 0 0;
+}

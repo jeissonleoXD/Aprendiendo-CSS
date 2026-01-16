@@ -1,0 +1,91 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f3f4f6;
+  margin: 0;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Encabezado principal */
+header {
+  text-align: center;
+  background-color: #3949ab;
+  color: white;
+  padding: 3vh 2vw;
+}
+
+/* Contenido principal */
+main {
+  padding: 2rem;
+}
+
+/* Estilo general de las secciones */
+section {
+  background-color: #fff;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  padding: 2em;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== ESTILO BASE DE LAS CAJAS ===== */
+.box {
+  width: 200px;
+  height: 100px;
+  background-color: #64b5f6;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px auto;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  text-align: center;
+
+  /* Transición general para suavizar los efectos */
+  transition: all 0.5s ease;
+}
+
+/* ===== 1️⃣ CAMBIO DE COLOR AL PASAR EL MOUSE ===== */
+.color-hover:hover {
+  background-color: #1e88e5;
+}
+
+/* ===== 2️⃣ CAMBIO DE TAMAÑO ===== */
+.size-hover:hover {
+  transform: scale(1.3);
+  background-color: #43a047;
+}
+
+/* ===== 3️⃣ MOVIMIENTO HORIZONTAL ===== */
+.move-hover:hover {
+  transform: translateX(100px);
+  background-color: #ef5350;
+}
+
+/* ===== 4️⃣ TRANSICIONES MÚLTIPLES ===== */
+.multi-hover {
+  background-color: #ab47bc;
+  box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+
+  /* Transiciones específicas para mejor control */
+  transition: background-color 0.5s, transform 0.5s, box-shadow 0.5s;
+}
+
+.multi-hover:hover {
+  background-color: #8e24aa;
+  transform: scale(1.1) rotate(3deg);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+  text-align: center;
+  background-color: #eeeeee;
+  padding: 15px;
+  font-style: italic;
+  color: #555;
+}

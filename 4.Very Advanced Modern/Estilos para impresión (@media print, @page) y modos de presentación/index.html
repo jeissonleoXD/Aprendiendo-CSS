@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estilos para Impresión en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="no-print">
+      <h1>🖨 Estilos para Impresión Profesionales</h1>
+      <p>Demostración de una hoja preparada para imprimir sin errores.</p>
+      <button onclick="window.print()">🧾 Imprimir esta página</button>
+    </header>
+
+    <main>
+      <article>
+        <h2>Informe de ejemplo</h2>
+        <p>
+          Este documento demuestra cómo aplicar estilos específicos de impresión
+          con CSS moderno, eliminando fondos innecesarios, ajustando márgenes y
+          añadiendo numeración automática de páginas.
+        </p>
+
+        <section>
+          <h3>Recomendaciones</h3>
+          <ul>
+            <li>
+              Usar <code>@media print</code> para estilos exclusivos de papel.
+            </li>
+            <li>Evitar fondos o colores pesados.</li>
+            <li>Mostrar URLs completas si es necesario.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Imagen de ejemplo</h3>
+          <img src="https://picsum.photos/600/300" alt="Imagen de ejemplo" />
+          <p>
+            Las imágenes deben imprimirse sin efectos visuales. Este ejemplo usa
+            bordes simples y sin sombras.
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <footer class="no-print">
+      <p>Hecho con 🧡 y buenas prácticas de impresión CSS.</p>
+    </footer>
+  </body>
+</html>

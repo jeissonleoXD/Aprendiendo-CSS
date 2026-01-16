@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Posicionamiento, Herencia y Cascada en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Posicionamiento básico, herencia y cascada en CSS</h1>
+
+    <section class="container">
+      <p>
+        Este párrafo está dentro de un contenedor con
+        <strong>position: static</strong>, que es el comportamiento por defecto
+        del flujo del documento. Los elementos se ubican naturalmente uno debajo
+        del otro.
+      </p>
+
+      <div class="relative-box">
+        <p>
+          Esta caja usa <strong>position: relative</strong>. Se ha movido un
+          poco hacia la derecha y hacia abajo, pero conserva su espacio original
+          en el flujo del documento.
+        </p>
+      </div>
+
+      <div class="child-box">
+        <p>
+          Este texto hereda el <strong>color</strong> y la
+          <strong>tipografía</strong> de su contenedor padre gracias a la
+          propiedad de <em>herencia</em>.
+        </p>
+      </div>
+    </section>
+
+    <section class="cascade">
+      <h2>Ejemplo de cascada en CSS</h2>
+      <p>
+        La <strong>cascada</strong> determina qué reglas tienen prioridad cuando
+        varias afectan al mismo elemento. CSS analiza las reglas según su
+        <em>especificidad</em> y su <em>orden</em> en el código.
+      </p>
+      <p class="priority">
+        Esta regla usa una clase con mayor prioridad, por eso se muestra con
+        color distinto y estilo resaltado.
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        Hecho con ❤️ para aprender sobre posicionamiento, herencia y cascada en
+        CSS.
+      </p>
+    </footer>
+  </body>
+</html>

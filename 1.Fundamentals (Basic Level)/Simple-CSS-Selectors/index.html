@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Selectores CSS - Guía para Principiantes</title>
+    <!-- Conectamos el archivo externo de estilos CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="main-title">Aprendiendo Selectores en CSS</h1>
+      <p class="intro">
+        En esta página aprenderás a usar los
+        <strong>selectores básicos</strong> de CSS: etiqueta, clase, id y
+        agrupación. Estos son la base para aplicar estilos en una página web.
+      </p>
+    </header>
+
+    <main>
+      <section>
+        <h2>1️⃣ Selector de Etiqueta</h2>
+        <p>
+          Este tipo de selector se aplica directamente al nombre de una etiqueta
+          HTML. Por ejemplo, si escribimos <code>p { color: blue; }</code>,
+          **todos los párrafos** (&lt;p&gt;) del documento tendrán texto azul.
+        </p>
+        <p>
+          Los selectores por etiqueta son útiles para dar un estilo general a
+          todos los elementos del mismo tipo, como títulos, párrafos o listas.
+        </p>
+      </section>
+
+      <section>
+        <h2>2️⃣ Selector de Clase</h2>
+        <p class="highlight">
+          El selector de <strong>clase</strong> se utiliza cuando queremos
+          aplicar un estilo solo a algunos elementos. Para ello usamos el
+          atributo <code>class="nombre"</code> en el HTML y en el CSS lo
+          llamamos con un punto: <code>.nombre</code>.
+        </p>
+        <p>
+          En este ejemplo, este párrafo tiene la clase <code>destacado</code>,
+          lo que le da un fondo suave y un borde lateral.
+        </p>
+      </section>
+
+      <section>
+        <h2>3️⃣ Selector de ID</h2>
+        <p>
+          El selector de <strong>ID</strong> sirve para aplicar estilos a un
+          único elemento. Se usa el atributo <code>id="nombre"</code> y en el
+          CSS se llama con un numeral (#). Por ejemplo,
+          <code>#titulo-principal</code> da estilo a un solo título.
+        </p>
+      </section>
+
+      <section>
+        <h2>4️⃣ Agrupación de Selectores</h2>
+        <p>
+          A veces queremos que varios elementos compartan el mismo estilo. En
+          lugar de repetir el código, los podemos **agrupar** separándolos con
+          comas.
+        </p>
+        <p>
+          Por ejemplo: <code>h2, h3, strong { color: darkred; }</code>
+          hace que todos los títulos h2, h3 y el texto en negrita se vean del
+          mismo color.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Hecho con ❤️ para aprender CSS desde cero.</p>
+    </footer>
+  </body>
+</html>

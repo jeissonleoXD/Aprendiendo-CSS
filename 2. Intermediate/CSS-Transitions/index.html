@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transiciones en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Transiciones en CSS</h1>
+      <p>
+        Aprende a crear efectos suaves y atractivos con la propiedad
+        <strong>transition</strong>.
+      </p>
+    </header>
+
+    <main>
+      <!-- ===== CAMBIO DE COLOR ===== -->
+      <section class="color-section">
+        <h2>1️⃣ Cambio de color al pasar el cursor</h2>
+        <div class="box color-hover">Pasa el cursor por aquí 🎨</div>
+        <p>
+          La transición suaviza el cambio entre el color original y el nuevo
+          color de fondo.
+        </p>
+      </section>
+
+      <!-- ===== CAMBIO DE TAMAÑO ===== -->
+      <section class="size-section">
+        <h2>2️⃣ Aumento de tamaño (transformación suave)</h2>
+        <div class="box size-hover">¡Acércate con el cursor! 🔍</div>
+        <p>
+          Usamos <code>transform: scale()</code> junto con
+          <code>transition</code> para agrandar la caja de forma progresiva.
+        </p>
+      </section>
+
+      <!-- ===== MOVIMIENTO ===== -->
+      <section class="movement-section">
+        <h2>3️⃣ Movimiento con transición</h2>
+        <div class="box move-hover">🏃‍♂️ Mírame moverme</div>
+        <p>
+          Con <code>transform: translateX()</code> y
+          <code>transition</code> logramos un desplazamiento fluido.
+        </p>
+      </section>
+
+      <!-- ===== TRANSICIONES MÚLTIPLES ===== -->
+      <section class="multi-section">
+        <h2>4️⃣ Transiciones múltiples</h2>
+        <div class="box multi-hover">✨ Hover mágico</div>
+        <p>
+          Se animan varias propiedades al mismo tiempo: color, tamaño, rotación
+          y sombra.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Hecho con ❤️ para aprender sobre transiciones CSS y animaciones suaves.
+      </p>
+    </footer>
+  </body>
+</html>

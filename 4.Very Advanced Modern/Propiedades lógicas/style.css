@@ -1,0 +1,145 @@
+/* ==========================================================
+   VARIABLES GLOBALES Y CONFIGURACIÓN BASE
+   ========================================================== */
+:root {
+  --color-fondo: #f9fafb;
+  --color-primario: #2563eb;
+  --color-secundario: #60a5fa;
+  --color-texto: #1e293b;
+  --radio: 14px;
+  --sombra: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --transicion: all 0.35s ease;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  margin: 0;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+  font-size: clamp(0.95rem, 1vw + 0.4rem, 1.1rem);
+}
+
+/* ==========================================================
+   ENCABEZADO
+   ========================================================== */
+header {
+  background: linear-gradient(
+    135deg,
+    var(--color-primario),
+    var(--color-secundario)
+  );
+  color: white;
+  text-align: center;
+  padding-block: 3rem;
+  padding-inline: 1.5rem;
+  border-radius: 0 0 var(--radio) var(--radio);
+  box-shadow: var(--sombra);
+}
+
+/* ==========================================================
+   SECCIONES Y TARJETAS DEMO
+   ========================================================== */
+main {
+  max-inline-size: 1000px;
+  margin-inline: auto;
+  padding-block: 3rem;
+  padding-inline: 1.5rem;
+}
+
+.demo {
+  margin-block-end: 3rem;
+}
+
+.card {
+  background: white;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding-block: 1.5rem;
+  padding-inline: 1.5rem;
+  border-inline-start: 5px solid var(--color-primario);
+  transition: var(--transicion);
+}
+
+.card:hover {
+  background: #eff6ff;
+  translate: 0 -2px;
+}
+
+/* ==========================================================
+   LAYOUT ADAPTABLE CON PROPIEDADES LÓGICAS
+   ========================================================== */
+.layout {
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+  background: white;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding-block: 1.5rem;
+  padding-inline: 1.5rem;
+}
+
+.sidebar {
+  background: var(--color-primario);
+  color: white;
+  padding-block: 1rem;
+  padding-inline: 1rem;
+  border-radius: var(--radio);
+  inline-size: 200px;
+}
+
+.contenido {
+  flex: 1;
+  padding-block: 1rem;
+  padding-inline: 1rem;
+}
+
+/* ==========================================================
+   SWITCH DE DIRECCIÓN (LTR / RTL)
+   ========================================================== */
+.switch {
+  text-align: center;
+  margin-block-start: 3rem;
+}
+
+button {
+  background: var(--color-primario);
+  color: white;
+  border: none;
+  border-radius: var(--radio);
+  padding-block: 0.8rem;
+  padding-inline: 1.5rem;
+  margin-inline: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: var(--transicion);
+}
+
+button:hover {
+  background: var(--color-secundario);
+  transform: scale(1.05);
+}
+
+/* ==========================================================
+   RESPONSIVE LOGICAL DESIGN
+   ========================================================== */
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    inline-size: auto;
+  }
+}
+
+/* ==========================================================
+   PIE DE PÁGINA
+   ========================================================== */
+footer {
+  text-align: center;
+  background: #e0e7ff;
+  padding-block: 2rem;
+  border-radius: var(--radio) var(--radio) 0 0;
+}

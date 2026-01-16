@@ -1,0 +1,186 @@
+/* ==========================================================
+   ORGANIZACIÓN POR CAPAS
+   ========================================================== */
+
+/* 1️⃣ Declaramos el orden global de las capas (de menor a mayor prioridad) */
+@layer reset, base, components, theme, utilities;
+
+/* ==========================================================
+   CAPA RESET (elimina inconsistencias entre navegadores)
+   ========================================================== */
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    font-family: system-ui, sans-serif;
+  }
+
+  body {
+    background: #f9fafb;
+    color: #1f2937;
+    line-height: 1.6;
+  }
+
+  img {
+    max-width: 100%;
+    display: block;
+  }
+}
+
+/* ==========================================================
+   CAPA BASE (tipografía, estructura general)
+   ========================================================== */
+@layer base {
+  header {
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    color: white;
+    text-align: center;
+    padding: 3rem 1.5rem;
+    border-radius: 0 0 20px 20px;
+  }
+
+  h1 {
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+  }
+
+  h2 {
+    color: #2563eb;
+    margin: 1.5rem 0 1rem;
+  }
+
+  main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1rem;
+  }
+
+  footer {
+    text-align: center;
+    background: #e0e7ff;
+    padding: 1rem;
+    border-radius: 20px 20px 0 0;
+  }
+
+  .texto {
+    padding: 1.2rem;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  }
+}
+
+/* ==========================================================
+   CAPA COMPONENTS (botones, tarjetas, bloques)
+   ========================================================== */
+@layer components {
+  .btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+
+  .btn:hover {
+    background: #3b82f6;
+    transform: scale(1.05);
+  }
+
+  .btn.secundario {
+    background: #64748b;
+  }
+
+  .card {
+    background: white;
+    border-radius: 14px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-4px);
+  }
+
+  .tarjetas {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    margin-top: 2rem;
+  }
+}
+
+/* ==========================================================
+   CAPA THEME (tema visual general)
+   ========================================================== */
+@layer theme {
+  :root {
+    --color-primario: #9333ea;
+    --color-secundario: #c084fc;
+    --color-texto: #1e293b;
+  }
+
+  body {
+    background: #faf5ff;
+    color: var(--color-texto);
+  }
+
+  h1,
+  h2,
+  h3 {
+    color: var(--color-primario);
+  }
+
+  .btn {
+    background: var(--color-primario);
+  }
+
+  .btn:hover {
+    background: var(--color-secundario);
+  }
+}
+
+/* ==========================================================
+   CAPA UTILITIES (ajustes rápidos y overrides)
+   ========================================================== */
+@layer utilities {
+  .texto {
+    color: #475569;
+    font-style: italic;
+  }
+
+  .btn.secundario {
+    border: 2px dashed var(--color-primario);
+    background: transparent;
+    color: var(--color-primario);
+  }
+
+  .btn.secundario:hover {
+    background: var(--color-primario);
+    color: white;
+  }
+
+  @media (max-width: 600px) {
+    header {
+      padding: 2rem 1rem;
+    }
+
+    .card {
+      padding: 1rem;
+    }
+
+    main {
+      padding: 0.5rem;
+    }
+  }
+}

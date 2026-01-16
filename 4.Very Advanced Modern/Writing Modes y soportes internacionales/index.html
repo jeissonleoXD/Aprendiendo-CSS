@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Writing Modes y Soporte Internacional en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Writing Modes en CSS 🈶</h1>
+      <p>
+        Controla la dirección y orientación del texto para soportar diferentes
+        sistemas de escritura. Ideal para proyectos internacionales o
+        multilingües.
+      </p>
+    </header>
+
+    <main>
+      <section class="bloque horizontal">
+        <h2>✍️ Modo de escritura horizontal (por defecto)</h2>
+        <p>
+          Este es el flujo natural del texto en la mayoría de los idiomas
+          occidentales, de izquierda a derecha y de arriba hacia abajo.
+        </p>
+      </section>
+
+      <section class="bloque vertical-rl">
+        <h2>🈹 Escritura vertical (de derecha a izquierda)</h2>
+        <p>
+          CSS permite cambiar la dirección con
+          <code>writing-mode: vertical-rl;</code>. Este modo se usa en idiomas
+          como japonés o chino tradicional.
+        </p>
+      </section>
+
+      <section class="bloque vertical-lr">
+        <h2>🈺 Escritura vertical (de izquierda a derecha)</h2>
+        <p>
+          Otra variación menos común pero posible con
+          <code>writing-mode: vertical-lr;</code>.
+        </p>
+      </section>
+
+      <section class="bloque rtl">
+        <h2>🇸🇦 Escritura de derecha a izquierda (RTL)</h2>
+        <p>
+          Usado en idiomas como árabe o hebreo, con la propiedad
+          <code>direction: rtl;</code>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Hecho con 🌍 para aprender sobre soporte internacional con CSS Writing
+        Modes.
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Selectores avanzados y pseudo-clases</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Encabezado principal -->
+    <header>
+      <h1>Selectores avanzados y pseudo-clases en CSS</h1>
+      <p>
+        Aprende a aplicar estilos precisos y dinámicos con selectores de nivel
+        intermedio.
+      </p>
+    </header>
+
+    <main>
+      <!-- ===== SELECTOR DE HIJO DIRECTO (>) ===== -->
+      <section class="direct-children">
+        <h2>Selector de hijo directo (&gt;)</h2>
+
+        <div class="container">
+          <p>
+            Este párrafo está directamente dentro del contenedor (afectado por
+            el selector).
+          </p>
+          <div>
+            <p>
+              Este párrafo está dentro de un DIV hijo, por lo tanto, NO es hijo
+              directo.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SELECTOR DE HERMANO ADYACENTE (+) ===== -->
+      <section class="adjacent-siblings">
+        <h2>Selector de hermano adyacente (+)</h2>
+
+        <h3>Subtítulo</h3>
+        <p>
+          Este párrafo está justo después del h3, por eso se le aplica el estilo
+          especial.
+        </p>
+        <p>
+          Este párrafo NO se ve afectado, porque no está inmediatamente después
+          del h3.
+        </p>
+      </section>
+
+      <!-- ===== SELECTOR DE ATRIBUTO ===== -->
+      <section class="attributes">
+        <h2>Selector de atributo</h2>
+
+        <a href="https://openai.com" target="_blank">
+          Enlace externo (target="_blank")
+        </a>
+        <br /><br />
+        <a href="pagina-interna.html"> Enlace interno </a>
+
+        <br /><br />
+        <input type="text" placeholder="Escribe algo..." />
+        <br /><br />
+        <input type="password" placeholder="Contraseña" />
+      </section>
+
+      <!-- ===== PSEUDO-CLASES INTERACTIVAS ===== -->
+      <section class="pseudo">
+        <h2>Pseudo-clases interactivas</h2>
+
+        <button>Pasar el mouse sobre mí</button>
+        <br /><br />
+        <input type="text" placeholder="Haz clic para escribir" />
+      </section>
+
+      <!-- ===== PSEUDO-CLASES ESTRUCTURALES ===== -->
+      <section class="nth-list">
+        <h2>Pseudo-clases estructurales</h2>
+
+        <ul>
+          <li>Elemento 1</li>
+          <li>Elemento 2</li>
+          <li>Elemento 3</li>
+          <li>Elemento 4</li>
+          <li>Elemento 5</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+      <p>
+        Hecho con ❤️ para aprender sobre selectores avanzados y pseudo-clases en
+        CSS.
+      </p>
+    </footer>
+  </body>
+</html>

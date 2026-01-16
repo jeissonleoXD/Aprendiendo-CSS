@@ -1,0 +1,101 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f3f4f6;
+  margin: 0;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  background-color: #3949ab;
+  color: white;
+  padding: 3vh 2vw;
+}
+
+main {
+  padding: 2rem;
+}
+
+section {
+  background-color: #fff;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  padding: 2em;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== ESTILO GENERAL DE CAJAS ===== */
+.box {
+  background-color: #64b5f6;
+  color: white;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  margin: 20px auto;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+/* ===== 1️⃣ ANCHO FLEXIBLE ===== */
+.box.width-responsive {
+  width: calc(100% - 60px); /* 100% del contenedor menos 60px */
+  max-width: 600px;
+}
+
+/* ===== 2️⃣ ALTURA ADAPTATIVA ===== */
+.box.height-adaptive {
+  height: calc(50vh - 40px); /* 50% de la altura de la ventana menos 40px */
+  background-color: #43a047;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== 3️⃣ TEXTO DINÁMICO ===== */
+.dynamic-text {
+  background-color: #ffe082;
+  border-radius: 8px;
+  padding: calc(1em + 10px);
+  font-size: calc(
+    1rem + 0.5vw
+  ); /* Aumenta ligeramente con el ancho de pantalla */
+  text-align: center;
+  color: #795548;
+}
+
+/* ===== 4️⃣ COMBINACIÓN DE UNIDADES ===== */
+.combined-container {
+  background-color: #c5e1a5;
+  padding: calc(2em + 10px);
+  border-radius: 10px;
+}
+
+.block {
+  background-color: #8bc34a;
+  width: calc(80% - 2em);
+  height: calc(150px + 5vh);
+  margin: calc(1em + 10px) auto;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: calc(1rem + 0.3vw);
+  transition: transform 0.4s ease;
+}
+
+.block:hover {
+  transform: scale(1.05);
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+  text-align: center;
+  background-color: #eeeeee;
+  padding: 15px;
+  font-style: italic;
+  color: #555;
+}

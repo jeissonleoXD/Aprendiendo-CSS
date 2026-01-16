@@ -1,0 +1,85 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #fafafa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  background-color: #1e88e5;
+  color: white;
+  padding: 25px;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 40px;
+  background-color: #fff;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+/* ===== ::before y ::after ===== */
+.quote {
+  position: relative;
+  background-color: #f1f8e9;
+  border-left: 5px solid #4caf50;
+  padding: 15px 20px 15px 40px;
+  font-style: italic;
+}
+
+/* Inserta comillas antes del texto */
+.quote::before {
+  content: "❝";
+  font-size: 36px;
+  color: #4caf50;
+  position: absolute;
+  left: 10px;
+  top: -5px;
+}
+
+/* Inserta comillas de cierre después del texto */
+.quote::after {
+  content: "❞";
+  font-size: 36px;
+  color: #4caf50;
+  position: absolute;
+  right: 15px;
+  bottom: -10px;
+}
+
+/* ===== ::first-letter ===== */
+.first-letter p::first-letter {
+  font-size: 300%;
+  font-weight: bold;
+  color: #c62828;
+  float: left;
+  margin-right: 8px;
+  line-height: 1;
+  font-family: "Georgia", serif;
+}
+
+/* ===== ::first-line ===== */
+.first-line p::first-line {
+  font-weight: bold;
+  color: #1a237e;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+  text-align: center;
+  background-color: #eeeeee;
+  padding: 15px;
+  font-style: italic;
+  color: #555;
+}

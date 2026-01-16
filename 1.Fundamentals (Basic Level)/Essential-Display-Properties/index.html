@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Propiedades de Presentación en CSS</title>
+    <!-- Vinculamos la hoja de estilos externa -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="main-title">Propiedades Esenciales de Presentación en CSS</h1>
+      <p class="intro">
+        Las propiedades de presentación controlan cómo se **muestra el contenido
+        visualmente**. Aquí aprenderás sobre colores, fuentes, alineación y
+        decoración del texto.
+      </p>
+    </header>
+
+    <main>
+      <section>
+        <h2>1️⃣ Color de texto y color de fondo</h2>
+        <p class="text-color">
+          El color del texto se define con la propiedad <code>color</code>, y el
+          color de fondo con <code>background-color</code>.
+        </p>
+        <p class="bg-color">
+          Este párrafo tiene texto blanco y fondo azul para resaltar el
+          contraste.
+        </p>
+      </section>
+
+      <section>
+        <h2>2️⃣ Tipografía: familia, tamaño y peso</h2>
+        <p class="typography">
+          Podemos cambiar la **fuente (font-family)**, el **tamaño (font-size)**
+          y el **peso (font-weight)** del texto. También podemos combinar
+          diferentes estilos de letras para jerarquizar la información.
+        </p>
+        <p class="bold-text">
+          Este texto está en negrita usando <code>font-weight: bold;</code>
+        </p>
+        <p class="large-text">
+          Este texto tiene un tamaño más grande usando
+          <code>font-size: 24px;</code>
+        </p>
+      </section>
+
+      <section>
+        <h2>3️⃣ Alineación del texto</h2>
+        <p class="text-left">Texto alineado a la izquierda (por defecto).</p>
+        <p class="text-center">Texto alineado al centro.</p>
+        <p class="text-right">Texto alineado a la derecha.</p>
+        <p class="text-justify">
+          Texto justificado: distribuye las palabras uniformemente a lo largo de
+          la línea, creando un aspecto más formal y limpio en párrafos largos.
+        </p>
+      </section>
+
+      <section>
+        <h2>4️⃣ Decoración del texto</h2>
+        <p class="text-underline">
+          Este texto está subrayado con <code>text-decoration: underline;</code>
+        </p>
+        <p class="text-strike">
+          Este texto tiene una línea encima con
+          <code>text-decoration: line-through;</code>
+        </p>
+        <p class="no-decoration">
+          Los enlaces suelen tener subrayado por defecto, pero podemos quitarlo
+          con <code>text-decoration: none;</code>
+        </p>
+        <a href="#" class="link">Soy un enlace estilizado con CSS</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Hecho con ❤️ para aprender las propiedades esenciales de presentación en
+        CSS.
+      </p>
+    </footer>
+  </body>
+</html>

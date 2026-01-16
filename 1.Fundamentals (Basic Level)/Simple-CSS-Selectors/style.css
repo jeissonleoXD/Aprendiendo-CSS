@@ -1,0 +1,72 @@
+/* ===== Estilos generales (básicos) ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f9fafc;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #222;
+}
+
+/* ===== Selector de etiqueta ===== */
+/* Aplica a todos los párrafos del sitio */
+p {
+  font-size: 18px;
+  color: #2a2a8f;
+}
+
+/* ===== Selector de clase ===== */
+/* Se aplica solo a los elementos con class="destacado" */
+.highlight {
+  background-color: #e8f1ff;
+  border-left: 6px solid royalblue;
+  padding: 12px;
+  border-radius: 5px;
+  color: #1a1a66;
+}
+
+/* ===== Selector de id ===== */
+/* Se aplica solo al elemento con id="main-title" */
+#main-title {
+  background-color: #4a3cda;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* ===== Agrupación de selectores ===== */
+/* Aplica el mismo color a h2, h3 y texto en negrita */
+h2,
+h3,
+strong {
+  color: #b00020;
+}
+
+/* ===== Estilos adicionales ===== */
+header,
+main,
+footer {
+  width: 80%;
+  margin: auto;
+  max-width: 900px;
+}
+
+header .intro {
+  background-color: #eef2ff;
+  padding: 15px;
+  border-radius: 8px;
+  color: #333;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  background-color: #e3e3e3;
+  color: #444;
+  font-size: 16px;
+  border-top: 2px solid #ccc;
+}

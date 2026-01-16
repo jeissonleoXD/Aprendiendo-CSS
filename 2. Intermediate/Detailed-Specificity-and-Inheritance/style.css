@@ -1,0 +1,81 @@
+/* ------------------------------------------------------
+   ESPECIFICIDAD Y HERENCIA
+   ------------------------------------------------------ */
+
+/* 🔹 Estilos globales (se aplican a todo el documento) */
+body {
+  font-family: "Segoe UI", sans-serif;
+  color: #222; /* Este color puede heredarse */
+  background: #f5f5f5;
+  margin: 0;
+  padding: 20px;
+}
+
+header,
+footer {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h1 {
+  color: #1a73e8;
+}
+
+/* 🔹 HERENCIA
+   Algunas propiedades como color y font-family se heredan automáticamente */
+.inheritance-demo {
+  color: darkgreen; /* Los elementos hijos heredan este color */
+  border: 2px solid darkgreen;
+  padding: 15px;
+  border-radius: 10px;
+  background: #e8f5e9;
+}
+
+.inheritance-demo .highlight {
+  color: crimson; /* Sobrescribe el color heredado */
+  font-weight: bold;
+}
+
+/* 🔹 ESPECIFICIDAD
+   Orden de prioridad:
+   1. !important
+   2. Estilos inline
+   3. ID (#)
+   4. Clase (.)
+   5. Elemento (etiqueta)
+*/
+
+/* Estilo general para párrafos */
+p {
+  color: gray;
+}
+
+/* Selector de clase */
+.content p {
+  color: darkorange;
+}
+
+/* Selector ID (tiene mayor prioridad que una clase) */
+#text {
+  color: steelblue;
+}
+
+/* Selector combinado con mayor especificidad */
+main .content #text {
+  color: rebeccapurple;
+}
+
+/* !important sobrescribe cualquier otra regla */
+#text {
+  color: red !important;
+}
+
+/* ------------------------------------------------------
+   PIE DE PÁGINA
+   ------------------------------------------------------ */
+footer {
+  text-align: center;
+  margin-top: 30px;
+  font-style: italic;
+  color: #555;
+}

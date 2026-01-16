@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Optimización y Rendimiento en CSS</title>
+
+    <!-- ✅ CSS principal (solo uno para evitar múltiples peticiones HTTP) -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- ⚠️ Evitar uso excesivo de @import (ralentiza la carga)
+  <style>
+    @import url("otros-estilos.css");
+  </style>
+  --></head>
+  <body>
+    <header>
+      <h1>⚡ Rendimiento y Optimización en CSS</h1>
+      <p>
+        Buenas prácticas para lograr sitios rápidos y eficientes con CSS
+        moderno.
+      </p>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h2>1️⃣ Minimizar y agrupar CSS</h2>
+        <p>
+          Combina reglas similares y evita estilos repetidos. Usa variables
+          globales para mantener coherencia sin duplicar código.
+        </p>
+      </section>
+
+      <section class="render">
+        <h2>2️⃣ Evitar bloqueos de renderizado</h2>
+        <p>
+          Coloca solo CSS esencial en el <code>&lt;head&gt;</code> y carga CSS
+          no crítico de forma asíncrona si el proyecto lo permite (ej.
+          <code>media="print"</code> o carga diferida).
+        </p>
+        <button class="boton">Hover para animar</button>
+      </section>
+
+      <section class="buenas-practicas">
+        <h2>3️⃣ Buenas prácticas de CSS moderno</h2>
+        <ul>
+          <li>
+            Usar <code>:where()</code> para reset sin aumentar especificidad.
+          </li>
+          <li>
+            Evitar selectores demasiado profundos (como
+            <code>div > ul > li > a</code>).
+          </li>
+          <li>
+            Reutilizar clases pequeñas y semánticas (<code>.btn</code>,
+            <code>.card</code>).
+          </li>
+          <li>
+            Usar <code>prefers-reduced-motion</code> para animaciones
+            accesibles.
+          </li>
+        </ul>
+      </section>
+
+      <section class="prueba">
+        <h2>4️⃣ Diseño ligero y escalable</h2>
+        <p>
+          Este ejemplo usa pocas sombras y gradientes controlados para mantener
+          bajo el consumo de GPU y mejorar el rendimiento.
+        </p>
+
+        <div class="card">
+          <h3>Tarjeta optimizada</h3>
+          <p>Diseñada con efectos suaves, sin recargar el DOM ni el GPU.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Hecho con 💚 para optimizar cada byte de tu CSS.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,104 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #fafafa;
+  color: #333;
+  margin: 0;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  background-color: #283593;
+  color: white;
+  padding: 25px;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  background-color: #fff;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  padding: 20px;
+}
+
+/* ===== POSITION: ABSOLUTE ===== */
+.absolute-container {
+  position: relative; /* El contenedor es el punto de referencia */
+  background-color: #f1f8e9;
+  border: 2px dashed #8bc34a;
+  height: 150px;
+  margin-top: 10px;
+}
+
+/* Estilo base de las cajas */
+.box {
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+  color: white;
+}
+
+.box.base {
+  background-color: #607d8b;
+  width: 150px;
+}
+
+/* Caja posicionada absolutamente */
+.box.absolute {
+  position: absolute;
+  top: 40px;
+  left: 120px;
+  width: 180px;
+  background-color: #2196f3;
+}
+
+/* ===== POSITION: FIXED ===== */
+.fixed-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 15px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s;
+}
+
+.fixed-button:hover {
+  background-color: #388e3c;
+}
+
+/* ===== FLOAT Y CLEAR ===== */
+.floating-image img {
+  float: left;
+  margin: 10px 15px 10px 0;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+}
+
+/* Bloque que limpia el flujo del float */
+.clear-block {
+  clear: both;
+  background-color: #e3f2fd;
+  border-left: 5px solid #2196f3;
+  padding: 10px;
+  margin-top: 15px;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+  text-align: center;
+  background-color: #eeeeee;
+  padding: 15px;
+  font-style: italic;
+  color: #555;
+}

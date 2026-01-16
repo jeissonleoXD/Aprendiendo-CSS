@@ -1,0 +1,118 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f9fafc;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  background-color: #283593;
+  color: white;
+  padding: 20px;
+}
+
+h1 {
+  margin: 0;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 40px;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  background-color: #fff;
+}
+
+/* ===== SELECTOR DE HIJO DIRECTO (>) ===== */
+.direct-children .container > p {
+  background-color: #e3f2fd;
+  border-left: 5px solid #2196f3;
+  padding: 10px;
+}
+
+/* ===== SELECTOR DE HERMANO ADYACENTE (+) ===== */
+.adjacent-siblings h3 + p {
+  background-color: #fff3e0;
+  border-left: 5px solid #ff9800;
+  padding: 10px;
+}
+
+/* ===== SELECTOR DE ATRIBUTO ===== */
+.attributes a[target="_blank"] {
+  color: #1565c0;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.attributes input[type="password"] {
+  background-color: #fff8e1;
+}
+
+/* ===== PSEUDO-CLASES INTERACTIVAS ===== */
+button {
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #388e3c;
+  transform: scale(1.05);
+}
+
+input[type="text"]:focus {
+  border: 2px solid #1976d2;
+  outline: none;
+  background-color: #e3f2fd;
+}
+
+/* ===== PSEUDO-CLASES ESTRUCTURALES ===== */
+.nth-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nth-list li {
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+}
+
+/* :nth-child() permite aplicar estilos por patrón */
+.nth-list li:nth-child(odd) {
+  /* Elementos impares */
+  background-color: #f1f8e9;
+}
+
+.nth-list li:nth-child(even) {
+  /* Elementos pares */
+  background-color: #e8f5e9;
+}
+
+.nth-list li:nth-child(3) {
+  /* Tercer elemento específico */
+  font-weight: bold;
+  color: #1b5e20;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #eeeeee;
+  font-style: italic;
+  color: #555;
+}

@@ -1,0 +1,143 @@
+/* ==========================================================
+   VARIABLES Y BASE
+   ========================================================== */
+:root {
+  --primario: #2563eb;
+  --secundario: #60a5fa;
+  --texto: #1e293b;
+  --fondo: #f9fafb;
+  --radio: 16px;
+  --sombra: 0 8px 24px rgba(0, 0, 0, 0.1);
+  --trans: all 0.35s ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  margin: 0;
+  line-height: 1.6;
+  font-size: clamp(0.95rem, 1vw + 0.4rem, 1.1rem);
+}
+
+header {
+  text-align: center;
+  padding-block: 3rem;
+  background: linear-gradient(135deg, var(--primario), var(--secundario));
+  color: white;
+  border-radius: 0 0 var(--radio) var(--radio);
+  box-shadow: var(--sombra);
+}
+
+/* ==========================================================
+   SECCIONES
+   ========================================================== */
+main {
+  max-inline-size: 1200px;
+  margin-inline: auto;
+  padding-block: 3rem;
+  padding-inline: 1.5rem;
+}
+
+h2 {
+  text-align: center;
+  color: var(--primario);
+  margin-block: 2.5rem 1rem;
+}
+
+/* ==========================================================
+   TARJETAS DE EJEMPLO
+   ========================================================== */
+.funciones {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.tarjeta {
+  background: white;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 1.5rem;
+  transition: var(--trans);
+}
+
+.tarjeta:hover {
+  transform: translateY(-6px);
+  background: #eff6ff;
+}
+
+/* ==========================================================
+   1️⃣ CLAMP() - texto fluido y adaptable
+   ========================================================== */
+.texto-clamp {
+  background: var(--primario);
+  color: white;
+  padding: 1rem;
+  border-radius: var(--radio);
+  text-align: center;
+  /* clamp(min, preferido, max) → se ajusta fluido dentro del rango */
+  font-size: clamp(1rem, 2vw + 0.5rem, 2rem);
+  transition: var(--trans);
+}
+
+/* ==========================================================
+   2️⃣ MIN() / MAX() - cajas adaptativas
+   ========================================================== */
+.caja-minmax {
+  background: linear-gradient(135deg, var(--secundario), var(--primario));
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  border-radius: var(--radio);
+  font-weight: 600;
+  /* Elige el valor más pequeño o grande dinámicamente */
+  inline-size: min(90%, 400px);
+  block-size: max(100px, 10vh);
+  margin-inline: auto;
+}
+
+/* ==========================================================
+   3️⃣ STEPS() - animación por saltos
+   ========================================================== */
+.barra-animada {
+  inline-size: 100%;
+  block-size: 12px;
+  border-radius: 6px;
+  background: #e2e8f0;
+  overflow: hidden;
+  position: relative;
+  margin-block: 1rem;
+}
+
+.barra-animada::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, var(--primario), var(--secundario));
+  inline-size: 0%;
+  animation: llenar 4s steps(8) infinite alternate;
+  border-radius: inherit;
+}
+
+@keyframes llenar {
+  to {
+    inline-size: 100%;
+  }
+}
+
+/* ==========================================================
+   PIE DE PÁGINA
+   ========================================================== */
+footer {
+  text-align: center;
+  background: #1e1b4b;
+  color: white;
+  padding-block: 2rem;
+  border-radius: var(--radio) var(--radio) 0 0;
+  margin-top: 4rem;
+}

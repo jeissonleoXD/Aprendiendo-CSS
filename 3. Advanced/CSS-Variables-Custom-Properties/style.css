@@ -1,0 +1,131 @@
+/* ==========================================================
+   VARIABLES CSS (CUSTOM PROPERTIES)
+   ========================================================== */
+
+/* Definición de variables globales reutilizables */
+:root {
+  --background-color: #fafafa;
+  --text-color: #222;
+  --primary-color: #1976d2;
+  --secondary-color: #64b5f6;
+  --accent-color: #fdd835;
+
+  --main-font: "Poppins", sans-serif;
+  --border-radius: 12px;
+  --box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  --transition-base: all 0.3s ease;
+}
+
+/* ==========================================================
+   ESTILOS GENERALES
+   ========================================================== */
+
+body {
+  font-family: var(--main-font);
+  margin: 0;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: var(--transition-base);
+}
+
+header {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+main {
+  padding: 30px;
+}
+
+h1,
+h2 {
+  color: var(--primary-color);
+}
+
+/* ==========================================================
+   TARJETAS DE COLORES
+   ========================================================== */
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin: 40px 0;
+}
+
+.color-card {
+  width: 200px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #ffffff;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  transition: var(--transition-base);
+  cursor: pointer;
+}
+
+/* Variantes de color usando variables */
+.card-primary {
+  background-color: var(--primary-color);
+}
+
+.card-secondary {
+  background-color: var(--secondary-color);
+}
+
+.card-accent {
+  background-color: var(--accent-color);
+  color: #000000;
+}
+
+/* Efecto visual al pasar el cursor */
+.color-card:hover {
+  transform: scale(1.08);
+}
+
+/* ==========================================================
+   CAMBIO DE TEMA (CLARO / OSCURO)
+   ========================================================== */
+
+.theme-switcher {
+  text-align: center;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+}
+
+button {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: var(--transition-base);
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: var(--accent-color);
+  color: #000000;
+}
+
+/* ==========================================================
+   PIE DE PÁGINA
+   ========================================================== */
+
+footer {
+  text-align: center;
+  background-color: #f5f5f5;
+  padding: 15px;
+  font-style: italic;
+  color: #555555;
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aspect Ratio en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Aspect Ratio: Control Preciso de Proporciones</h1>
+      <p>Define relaciones de ancho y alto sin cálculos manuales ni hacks.</p>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h2>¿Qué hace <code>aspect-ratio</code>?</h2>
+        <p>
+          Permite mantener una proporción constante entre el ancho y el alto de
+          un elemento, independientemente del tamaño de pantalla o del
+          contenedor. Ideal para
+          <strong>videos, tarjetas, imágenes o placeholders</strong>.
+        </p>
+      </section>
+
+      <section class="grid">
+        <div class="card ratio-1-1">
+          <span>1:1</span>
+        </div>
+
+        <div class="card ratio-16-9">
+          <span>16:9</span>
+        </div>
+
+        <div class="card ratio-4-3">
+          <span>4:3</span>
+        </div>
+
+        <div class="card ratio-3-2">
+          <span>3:2</span>
+        </div>
+
+        <div class="card ratio-21-9">
+          <span>21:9</span>
+        </div>
+      </section>
+
+      <section class="embed">
+        <h2>Video adaptable sin hacks</h2>
+        <div class="video-container">
+          <iframe
+            src="https://www.youtube.com/embed/jNQXAC9IVRw"
+            title="YouTube video"
+            allowfullscreen
+          >
+          </iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Hecho con 📐 para un CSS limpio, moderno y preciso.</p>
+    </footer>
+  </body>
+</html>

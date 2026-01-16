@@ -1,0 +1,137 @@
+/* ======================================================
+   VARIABLES Y RESET OPTIMIZADO
+   ====================================================== */
+
+/* ✅ Uso de :where() para reset sin aumentar especificidad */
+:where(*, *::before, *::after) {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-principal: #2563eb;
+  --color-fondo: #f9fafb;
+  --color-texto: #1e293b;
+  --radio: 12px;
+  --fuente: "Inter", system-ui, sans-serif;
+  --trans: all 0.3s ease;
+}
+
+/* ======================================================
+   BASE GLOBAL
+   ====================================================== */
+body {
+  font-family: var(--fuente);
+  line-height: 1.6;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* ======================================================
+   CABECERA
+   ====================================================== */
+header {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, var(--color-principal), #60a5fa);
+  color: white;
+  border-radius: var(--radio);
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ======================================================
+   CONTENIDO
+   ====================================================== */
+main h2 {
+  color: var(--color-principal);
+  margin-bottom: 0.5rem;
+}
+
+section {
+  background: white;
+  border-radius: var(--radio);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: var(--trans);
+}
+
+section:hover {
+  transform: translateY(-4px);
+}
+
+/* ======================================================
+   BOTÓN ANIMADO
+   ====================================================== */
+.boton {
+  background: var(--color-principal);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.4rem;
+  border-radius: var(--radio);
+  cursor: pointer;
+  transition: var(--trans);
+}
+
+.boton:hover {
+  background: #1d4ed8;
+  transform: scale(1.05);
+}
+
+/* ======================================================
+   TARJETA OPTIMIZADA
+   ====================================================== */
+.card {
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radio);
+  padding: 1rem;
+  background: linear-gradient(145deg, #ffffff, #f3f4f6);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  transition: var(--trans);
+}
+
+.card:hover {
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* ======================================================
+   ACCESIBILIDAD Y RENDIMIENTO
+   ====================================================== */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* ======================================================
+   MEDIA QUERY LIGERA (Responsive)
+   ====================================================== */
+@media (max-width: 600px) {
+  body {
+    padding: 1rem;
+  }
+
+  header {
+    padding: 1.5rem;
+  }
+
+  section {
+    padding: 1rem;
+  }
+}
+
+/* ======================================================
+   PIE DE PÁGINA
+   ====================================================== */
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 2rem;
+}

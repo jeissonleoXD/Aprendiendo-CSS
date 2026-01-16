@@ -1,0 +1,150 @@
+/* ==========================================================
+   VARIABLES GLOBALES
+   ========================================================== */
+:root {
+  --rojo: #ef4444;
+  --azul: #3b82f6;
+  --verde: #22c55e;
+  --morado: #a855f7;
+  --gris: #f3f4f6;
+  --texto: #1f2937;
+  --trans: all 0.3s ease;
+  --radio: 1rem;
+}
+
+/* ==========================================================
+   ESTILO BASE
+   ========================================================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--gris);
+  color: var(--texto);
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+header {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: linear-gradient(135deg, var(--azul), var(--morado));
+  color: white;
+  border-radius: 0 0 var(--radio) var(--radio);
+}
+
+/* ==========================================================
+   CARRUSEL HORIZONTAL
+   ========================================================== */
+.scroll-section {
+  margin-block: 4rem;
+  text-align: center;
+}
+
+.carrusel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  gap: 1rem;
+  padding-inline: 1rem;
+  border-radius: var(--radio);
+}
+
+.item {
+  flex: 0 0 90%;
+  height: 250px;
+  border-radius: var(--radio);
+  scroll-snap-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  font-weight: bold;
+  transition: var(--trans);
+}
+
+.item:hover {
+  transform: scale(1.05);
+}
+
+/* Colores de los ítems */
+.rojo {
+  background: var(--rojo);
+}
+.azul {
+  background: var(--azul);
+}
+.verde {
+  background: var(--verde);
+}
+.morado {
+  background: var(--morado);
+}
+
+/* ==========================================================
+   SCROLL SNAP VERTICAL (pantallas completas)
+   ========================================================== */
+.pantallas {
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+  border-radius: var(--radio);
+}
+
+.pantalla {
+  scroll-snap-align: start;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(2rem, 5vw, 5rem);
+  color: white;
+  font-weight: 700;
+}
+
+.p1 {
+  background: var(--rojo);
+}
+.p2 {
+  background: var(--azul);
+}
+.p3 {
+  background: var(--verde);
+}
+.p4 {
+  background: var(--morado);
+}
+
+/* ==========================================================
+   RESPONSIVIDAD
+   ========================================================== */
+@media (max-width: 768px) {
+  .item {
+    flex: 0 0 95%;
+    height: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .item {
+    flex: 0 0 100%;
+    height: 180px;
+  }
+}
+
+/* ==========================================================
+   PIE DE PÁGINA
+   ========================================================== */
+footer {
+  background: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  border-radius: var(--radio) var(--radio) 0 0;
+}

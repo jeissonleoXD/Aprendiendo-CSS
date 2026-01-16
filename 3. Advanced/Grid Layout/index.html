@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid Layout en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Grid Layout en CSS</h1>
+      <p>
+        Organiza el contenido en filas y columnas para crear diseños precisos,
+        limpios y totalmente adaptables.
+      </p>
+    </header>
+
+    <main>
+      <!-- ===================================================== -->
+      <section class="grid-basico">
+        <h2>1️⃣ Grid básico</h2>
+        <p>
+          Define filas y columnas fácilmente con <code>display: grid</code> y
+          propiedades como <code>grid-template-columns</code>.
+        </p>
+        <div class="contenedor-grid">
+          <div class="item">1</div>
+          <div class="item">2</div>
+          <div class="item">3</div>
+          <div class="item">4</div>
+          <div class="item">5</div>
+          <div class="item">6</div>
+        </div>
+      </section>
+
+      <!-- ===================================================== -->
+      <section class="grid-avanzado">
+        <h2>2️⃣ Control de filas y columnas</h2>
+        <p>
+          Con <code>grid-template-rows</code> y
+          <code>grid-template-columns</code> controlas exactamente el tamaño de
+          cada celda.
+        </p>
+        <div class="cuadricula">
+          <div class="item">A</div>
+          <div class="item">B</div>
+          <div class="item">C</div>
+          <div class="item">D</div>
+        </div>
+      </section>
+
+      <!-- ===================================================== -->
+      <section class="grid-posicionamiento">
+        <h2>3️⃣ Posicionamiento con grid-area</h2>
+        <p>
+          Puedes ubicar elementos en cualquier parte de la rejilla con nombres o
+          coordenadas.
+        </p>
+        <div class="layout">
+          <header class="cabecera">Cabecera</header>
+          <nav class="menu">Menú lateral</nav>
+          <article class="principal">Contenido principal</article>
+          <aside class="extra">Extra</aside>
+          <footer class="pie">Pie de página</footer>
+        </div>
+      </section>
+
+      <!-- ===================================================== -->
+      <section class="grid-responsivo">
+        <h2>4️⃣ Grid adaptable (auto-fit y minmax)</h2>
+        <p>
+          Combina <code>repeat()</code>, <code>auto-fit</code> y
+          <code>minmax()</code> para que la cuadrícula se adapte a cualquier
+          pantalla.
+        </p>
+        <div class="galeria">
+          <div class="card">🌄</div>
+          <div class="card">🌅</div>
+          <div class="card">🌃</div>
+          <div class="card">🌆</div>
+          <div class="card">🌇</div>
+          <div class="card">🌉</div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Hecho con ❤️ para aprender CSS Grid Layout</p>
+    </footer>
+  </body>
+</html>

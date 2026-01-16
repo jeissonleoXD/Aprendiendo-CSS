@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Isolation en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Isolation: Control de Capas y Efectos Gráficos</h1>
+      <p>
+        Evita que los modos de mezcla afecten elementos externos y crea
+        contextos de apilamiento seguros.
+      </p>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h2>¿Qué hace <code>isolation</code>?</h2>
+        <p>
+          La propiedad <code>isolation</code> indica si un elemento debe crear
+          su propio <strong>contexto de apilamiento</strong>. Es esencial cuando
+          se usan efectos de mezcla (<code>mix-blend-mode</code>) o
+          transparencias, para evitar que esos efectos se mezclen con todo el
+          fondo del documento.
+        </p>
+      </section>
+
+      <section class="demo">
+        <h2>Ejemplo sin aislamiento</h2>
+        <div class="escenario">
+          <div class="fondo"></div>
+          <div class="burbuja sin-isolation">Sin isolation</div>
+        </div>
+
+        <h2>Ejemplo con aislamiento</h2>
+        <div class="escenario">
+          <div class="fondo"></div>
+          <div class="burbuja con-isolation">Con isolation</div>
+        </div>
+      </section>
+
+      <section class="extra">
+        <h2>Uso práctico</h2>
+        <p>
+          En interfaces avanzadas, <code>isolation: isolate;</code> garantiza
+          que los efectos visuales (como <code>mix-blend-mode</code> o
+          <code>filter</code>) solo se apliquen dentro del componente, sin
+          alterar elementos externos. Es ideal para tarjetas con transparencias,
+          modales, tooltips o secciones con blur.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Hecho con ✨ para dominar los contextos de apilamiento en CSS moderno.
+      </p>
+    </footer>
+  </body>
+</html>

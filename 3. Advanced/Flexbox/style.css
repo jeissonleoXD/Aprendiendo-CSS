@@ -1,0 +1,129 @@
+/* ==========================================================
+   FLEXBOX AVANZADO: Distribución flexible y adaptable
+   ========================================================== */
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background-color: #fafafa;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #1e88e5;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 40px;
+  border: 2px solid #e0e0e0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+  color: #1565c0;
+}
+
+/* ==========================================================
+   1️⃣ CONTENEDOR FLEX BÁSICO
+   ========================================================== */
+.flex-container {
+  display: flex; /* Activa Flexbox */
+  gap: 10px;
+  border: 2px dashed #90caf9;
+  padding: 15px;
+  background-color: #e3f2fd;
+}
+
+.item {
+  background-color: #64b5f6;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+  flex: 1; /* Distribuye el espacio de forma equitativa */
+}
+
+/* ==========================================================
+   2️⃣ ALINEACIÓN HORIZONTAL Y VERTICAL
+   ========================================================== */
+.alineado {
+  justify-content: space-between; /* Distribuye en eje X */
+  align-items: center; /* Centra en eje Y */
+  height: 120px;
+}
+
+/* ==========================================================
+   3️⃣ DIRECCIÓN (EJES)
+   ========================================================== */
+.fila {
+  flex-direction: row;
+}
+
+.columna {
+  flex-direction: column;
+  max-width: 200px;
+}
+
+/* ==========================================================
+   4️⃣ DISTRIBUCIÓN ADAPTABLE
+   ========================================================== */
+.adaptativo {
+  flex-wrap: wrap; /* Permite salto de línea */
+}
+
+.adaptativo .item {
+  flex: 1 1 120px; /* flex-grow, flex-shrink, flex-basis */
+}
+
+/* ==========================================================
+   5️⃣ LAYOUT COMPLETO CON FLEXBOX
+   ========================================================== */
+.pagina-flex {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.sidebar {
+  background-color: #81c784;
+  flex: 1; /* Ocupa una fracción del espacio */
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.contenido {
+  background-color: #fff59d;
+  flex: 2; /* Ocupa el doble del espacio que los otros */
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.extra {
+  background-color: #ba68c8;
+  flex: 1;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* ==========================================================
+   PIE DE PÁGINA
+   ========================================================== */
+footer {
+  background-color: #eeeeee;
+  text-align: center;
+  padding: 15px;
+  font-style: italic;
+  color: #555;
+}

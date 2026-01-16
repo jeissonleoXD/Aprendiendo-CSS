@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unidades relativas y adaptabilidad en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Unidades relativas y adaptabilidad</h1>
+      <p>
+        Explorando <strong>%</strong>, <strong>vw</strong>, <strong>vh</strong>,
+        <strong>em</strong> y <strong>rem</strong> para lograr diseños
+        flexibles.
+      </p>
+    </header>
+
+    <main>
+      <!-- ===== SECCIÓN 1: PORCENTAJES ===== -->
+      <section class="percentages">
+        <h2>1️⃣ Unidades en porcentaje (%)</h2>
+        <p>
+          Las unidades porcentuales permiten que el tamaño de los elementos se
+          adapte al tamaño del contenedor o la pantalla.
+        </p>
+
+        <div class="container">
+          <div class="box box-half">50% del contenedor</div>
+          <div class="box box-quarter">25% del contenedor</div>
+        </div>
+      </section>
+
+      <!-- ===== SECCIÓN 2: VW Y VH ===== -->
+      <section class="viewport-units">
+        <h2>2️⃣ Unidades de ventana (vw y vh)</h2>
+        <p>
+          <code>vw</code> representa el ancho del viewport y <code>vh</code> su
+          altura. 1vw = 1% del ancho de la pantalla.
+        </p>
+
+        <div class="banner">
+          <p>Este banner ocupa 50vw de ancho y 30vh de alto. 🌍</p>
+        </div>
+      </section>
+
+      <!-- ===== SECCIÓN 3: EM Y REM ===== -->
+      <section class="typography">
+        <h2>3️⃣ Unidades relativas de texto (em y rem)</h2>
+        <p>
+          <strong>em</strong> depende del tamaño de fuente del elemento padre,
+          mientras que <strong>rem</strong> depende del tamaño raíz del
+          documento (generalmente 16px).
+        </p>
+
+        <div class="text-example">
+          <p class="text-em">Texto con 2em (relativo al padre)</p>
+          <p class="text-rem">Texto con 2rem (relativo al documento)</p>
+        </div>
+      </section>
+
+      <!-- ===== SECCIÓN 4: COMBINACIÓN DE UNIDADES ===== -->
+      <section class="responsive-design">
+        <h2>4️⃣ Diseño adaptable</h2>
+        <p>
+          Combinando estas unidades podemos lograr una interfaz que se ajusta
+          sin romper el diseño en distintos dispositivos.
+        </p>
+
+        <div class="card">
+          <h3>🌟 Tarjeta adaptable</h3>
+          <p>
+            Usa <code>width: 80%</code>, <code>padding: 2em</code>,
+            <code>font-size: 1.2rem</code> y se centra automáticamente.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Hecho con ❤️ para aprender sobre unidades relativas y adaptabilidad en
+        CSS.
+      </p>
+    </footer>
+  </body>
+</html>

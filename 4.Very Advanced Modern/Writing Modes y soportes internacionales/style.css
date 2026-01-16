@@ -1,0 +1,138 @@
+/* ==========================================================
+   VARIABLES Y CONFIGURACIÓN GLOBAL
+   ========================================================== */
+:root {
+  --fondo: #f9fafb;
+  --texto: #1f2937;
+  --primario: #4f46e5;
+  --secundario: #818cf8;
+  --radio: 1rem;
+  --sombra: 0 6px 16px rgba(0, 0, 0, 0.08);
+  --transicion: all 0.3s ease;
+  --fuente: "Inter", system-ui, sans-serif;
+}
+
+/* ==========================================================
+   ESTILOS BASE
+   ========================================================== */
+body {
+  margin: 0;
+  font-family: var(--fuente);
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  background: linear-gradient(135deg, var(--primario), var(--secundario));
+  color: white;
+  padding: 3rem 1rem;
+  border-radius: 0 0 var(--radio) var(--radio);
+}
+
+h1 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  margin-bottom: 0.5em;
+}
+
+/* ==========================================================
+   SECCIONES DE DEMO
+   ========================================================== */
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 1.5rem;
+}
+
+.bloque {
+  background: white;
+  padding: 1.5rem;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  transition: var(--transicion);
+  overflow: auto;
+  min-height: 280px;
+}
+
+.bloque:hover {
+  transform: scale(1.02);
+}
+
+h2 {
+  color: var(--primario);
+  font-size: 1.2rem;
+}
+
+/* ==========================================================
+   WRITING MODES
+   ========================================================== */
+
+/* 🧩 Horizontal normal */
+.horizontal {
+  writing-mode: horizontal-tb; /* Valor por defecto */
+  border-left: 5px solid var(--primario);
+}
+
+/* 🈹 Vertical - de derecha a izquierda */
+.vertical-rl {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  border-right: 5px solid var(--secundario);
+}
+
+/* 🈺 Vertical - de izquierda a derecha */
+.vertical-lr {
+  writing-mode: vertical-lr;
+  text-orientation: upright;
+  border-left: 5px solid var(--secundario);
+}
+
+/* 🇸🇦 RTL (Right-To-Left) */
+.rtl {
+  direction: rtl;
+  border-right: 5px solid var(--primario);
+}
+
+/* ==========================================================
+   TIPOGRAFÍA Y AJUSTES INTERNACIONALES
+   ========================================================== */
+p {
+  font-size: clamp(0.9rem, 1vw + 0.3rem, 1rem);
+}
+
+code {
+  background: #eef2ff;
+  color: var(--primario);
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+/* ==========================================================
+   RESPONSIVIDAD
+   ========================================================== */
+@media (max-width: 768px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  .bloque {
+    min-height: 220px;
+  }
+}
+
+/* ==========================================================
+   PIE DE PÁGINA
+   ========================================================== */
+footer {
+  text-align: center;
+  background: #1e1b4b;
+  color: white;
+  padding: 2rem 1rem;
+  border-radius: var(--radio) var(--radio) 0 0;
+  margin-top: 3rem;
+}

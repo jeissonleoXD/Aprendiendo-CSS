@@ -1,0 +1,163 @@
+/* ==========================================================
+   DISEÑO RESPONSIVO CON MEDIA QUERIES
+   ========================================================== */
+
+/* ========================
+   ESTILOS BASE
+   (Pantallas grandes por defecto)
+   ======================== */
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background-color: #fafafa;
+  color: #333333;
+  line-height: 1.6;
+  transition: all 0.3s ease;
+}
+
+header {
+  background-color: #1976d2;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 30px;
+  border: 2px solid #e0e0e0;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+h1,
+h2 {
+  color: #1565c0;
+}
+
+/* ========================
+   GRID RESPONSIVO
+   ======================== */
+.grid-layout {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+/* ========================
+   TARJETAS
+   ======================== */
+.card {
+  background-color: #90caf9;
+  text-align: center;
+  padding: 40px 10px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #0d47a1;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* ==========================================================
+   MEDIA QUERIES
+   ========================================================== */
+
+/* ===== 1️⃣ Dispositivos grandes (≥1200px) ===== */
+@media (min-width: 1200px) {
+  body {
+    background-color: #e3f2fd;
+  }
+}
+
+/* ===== 2️⃣ Pantallas medianas
+   (Tablets horizontales: 768px–1199px)
+   ===== */
+@media (max-width: 1199px) and (min-width: 768px) {
+  .grid-layout {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  body {
+    background-color: #bbdefb;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+/* ===== 3️⃣ Tablets verticales
+   (481px–767px)
+   ===== */
+@media (max-width: 767px) and (min-width: 481px) {
+  .grid-layout {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card {
+    background-color: #64b5f6;
+    color: #ffffff;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  body {
+    background-color: #bbdefb;
+  }
+}
+
+/* ===== 4️⃣ Dispositivos móviles
+   (≤480px)
+   ===== */
+@media (max-width: 480px) {
+  .grid-layout {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .card {
+    background-color: #42a5f5;
+    padding: 25px;
+  }
+
+  body {
+    background-color: #90caf9;
+  }
+}
+
+/* ===== 5️⃣ Orientación horizontal ===== */
+@media (orientation: landscape) {
+  footer {
+    background-color: #1565c0;
+    color: #ffffff;
+  }
+}
+
+/* ==========================================================
+   PIE DE PÁGINA
+   ========================================================== */
+footer {
+  text-align: center;
+  background-color: #eeeeee;
+  padding: 15px;
+  font-style: italic;
+  color: #555555;
+}

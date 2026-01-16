@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transformaciones y Filtros en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ========================
+         ENCABEZADO
+         ======================== -->
+    <header>
+      <h1>Transformaciones y filtros en CSS</h1>
+      <p>
+        Controla forma, tamaño, rotación y efectos visuales sin depender de
+        imágenes.
+      </p>
+    </header>
+
+    <!-- ========================
+         CONTENIDO PRINCIPAL
+         ======================== -->
+    <main>
+      <!-- Sección introductoria -->
+      <section class="intro">
+        <h2>¿Qué hacen <code>transform</code> y <code>filter</code>?</h2>
+        <p>
+          <strong>Transform</strong> permite modificar la posición, rotación,
+          escala o inclinación de un elemento.<br />
+          <strong>Filter</strong> aplica efectos visuales como desenfoque,
+          brillo, contraste o saturación.
+        </p>
+      </section>
+
+      <!-- Sección de transformaciones -->
+      <section class="transform-container">
+        <div class="transform-card rotate">🔄 Rotar</div>
+        <div class="transform-card scale">📏 Escalar</div>
+        <div class="transform-card translate">➡️ Desplazar</div>
+        <div class="transform-card skew">📐 Sesgar</div>
+      </section>
+
+      <!-- Sección de filtros -->
+      <section class="filters">
+        <h2>Filtros visuales</h2>
+
+        <div class="filters-container">
+          <img
+            src="https://picsum.photos/300/200"
+            alt="Imagen original"
+            class="original"
+          />
+          <img
+            src="https://picsum.photos/300/200"
+            alt="Imagen con desenfoque"
+            class="blur"
+          />
+          <img
+            src="https://picsum.photos/300/200"
+            alt="Imagen con brillo"
+            class="brightness"
+          />
+          <img
+            src="https://picsum.photos/300/200"
+            alt="Imagen con efecto sepia"
+            class="sepia"
+          />
+        </div>
+      </section>
+    </main>
+
+    <!-- ========================
+         PIE DE PÁGINA
+         ======================== -->
+    <footer>
+      <p>Hecho con ❤️ para dominar transformaciones y filtros en CSS.</p>
+    </footer>
+  </body>
+</html>

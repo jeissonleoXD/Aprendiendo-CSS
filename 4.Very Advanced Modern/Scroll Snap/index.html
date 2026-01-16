@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scroll Snap en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Scroll Snap en CSS</h1>
+      <p>
+        Controla cómo el desplazamiento se “ajusta” a elementos hijos. Ideal
+        para carruseles, galerías o secciones de página de pantalla completa.
+      </p>
+    </header>
+
+    <main>
+      <section class="scroll-section horizontal">
+        <h2>
+          Carrusel horizontal con <code>scroll-snap-type: x mandatory;</code>
+        </h2>
+        <div class="carrusel">
+          <div class="item rojo">1</div>
+          <div class="item azul">2</div>
+          <div class="item verde">3</div>
+          <div class="item morado">4</div>
+        </div>
+      </section>
+
+      <section class="scroll-section vertical">
+        <h2>
+          Secciones de página con <code>scroll-snap-type: y mandatory;</code>
+        </h2>
+        <div class="pantallas">
+          <div class="pantalla p1">Inicio</div>
+          <div class="pantalla p2">Sobre mí</div>
+          <div class="pantalla p3">Proyectos</div>
+          <div class="pantalla p4">Contacto</div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Hecho con ⚙️ para dominar el Scroll Snap moderno en CSS puro.</p>
+    </footer>
+  </body>
+</html>

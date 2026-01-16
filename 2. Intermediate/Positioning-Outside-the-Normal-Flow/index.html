@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Posicionamiento fuera del flujo normal en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Encabezado principal -->
+    <header>
+      <h1>Posicionamiento fuera del flujo normal</h1>
+      <p>
+        Explorando <strong>absolute</strong>, <strong>fixed</strong>,
+        <strong>float</strong> y <strong>clear</strong> en CSS.
+      </p>
+    </header>
+
+    <main>
+      <!-- ===== POSITION: ABSOLUTE ===== -->
+      <section class="absolute-section">
+        <h2>position: absolute</h2>
+
+        <div class="absolute-container">
+          <div class="box base">Caja base (posición normal)</div>
+          <div class="box absolute">Caja con position: absolute</div>
+        </div>
+
+        <p>
+          La caja azul usa <code>position: absolute</code>, lo que la saca del
+          flujo normal y la posiciona con coordenadas relativas al contenedor
+          más cercano con posición establecida.
+        </p>
+      </section>
+
+      <!-- ===== POSITION: FIXED ===== -->
+      <section class="fixed-section">
+        <h2>position: fixed</h2>
+        <p>
+          El botón verde en la esquina inferior derecha permanece fijo incluso
+          al hacer scroll.
+        </p>
+      </section>
+
+      <!-- Botón fijo -->
+      <button class="fixed-button">Ayuda 💬</button>
+
+      <!-- ===== FLOAT Y CLEAR ===== -->
+      <section class="float-section">
+        <h2>Elementos flotantes (float) y control con clear</h2>
+
+        <div class="floating-image">
+          <img src="https://picsum.photos/150" alt="Imagen de ejemplo" />
+        </div>
+
+        <p>
+          Este texto se envuelve alrededor de la imagen porque la imagen está
+          flotando a la izquierda con <code>float: left;</code>. Es una técnica
+          clásica usada antes de Flexbox para crear diseños con columnas o texto
+          alrededor de imágenes.
+        </p>
+
+        <p>
+          Para evitar que el contenido siguiente se suba o se solape con los
+          elementos flotantes, usamos la propiedad <code>clear</code> en el
+          siguiente bloque.
+        </p>
+
+        <div class="clear-block">
+          <p>
+            Este bloque tiene <code>clear: both;</code> y se sitúa por debajo
+            del contenido flotante.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+      <p>
+        Hecho con ❤️ para aprender sobre posicionamiento fuera del flujo normal
+        en CSS.
+      </p>
+    </footer>
+  </body>
+</html>

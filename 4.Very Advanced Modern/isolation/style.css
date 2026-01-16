@@ -1,0 +1,131 @@
+/* ==========================================================
+   VARIABLES Y ESTILO GLOBAL
+   ========================================================== */
+:root {
+  --fondo: #f9fafb;
+  --texto: #1f2937;
+  --primario: #2563eb;
+  --secundario: #60a5fa;
+  --radio: 16px;
+  --sombra: 0 8px 24px rgba(0, 0, 0, 0.1);
+  --trans: all 0.35s ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  margin: 0;
+  line-height: 1.6;
+  font-size: clamp(0.95rem, 1vw + 0.4rem, 1.1rem);
+}
+
+header {
+  background: linear-gradient(135deg, var(--primario), var(--secundario));
+  color: white;
+  text-align: center;
+  padding-block: 3rem;
+  border-radius: 0 0 var(--radio) var(--radio);
+  box-shadow: var(--sombra);
+}
+
+/* ==========================================================
+   SECCIONES
+   ========================================================== */
+main {
+  max-inline-size: 1200px;
+  margin-inline: auto;
+  padding-block: 3rem;
+  padding-inline: 1.5rem;
+}
+
+h2 {
+  text-align: center;
+  margin-block: 2.5rem 1rem;
+  color: var(--primario);
+}
+
+/* ==========================================================
+   DEMOSTRACIÓN VISUAL
+   ========================================================== */
+.escenario {
+  position: relative;
+  inline-size: 100%;
+  max-inline-size: 700px;
+  margin-inline: auto;
+  aspect-ratio: 16 / 9;
+  margin-block: 2rem;
+  border-radius: var(--radio);
+  overflow: hidden;
+  box-shadow: var(--sombra);
+}
+
+/* Fondo de colores mezclados */
+.fondo {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #fbbf24, #ef4444, #3b82f6);
+  background-size: 300% 300%;
+  animation: mover 10s infinite alternate ease-in-out;
+  z-index: 0;
+}
+
+@keyframes mover {
+  from {
+    background-position: 0% 50%;
+  }
+  to {
+    background-position: 100% 50%;
+  }
+}
+
+/* Burbuja semitransparente */
+.burbuja {
+  position: absolute;
+  inset: 25% 30%;
+  background: white;
+  border-radius: 50%;
+  box-shadow: var(--sombra);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: var(--primario);
+  mix-blend-mode: multiply;
+  z-index: 1;
+  transition: var(--trans);
+  font-size: 1.2rem;
+}
+
+/* Sin isolation: se mezcla con todo el fondo */
+.sin-isolation {
+  isolation: auto; /* comportamiento por defecto */
+}
+
+/* Con isolation: se limita su mezcla al contexto del escenario */
+.con-isolation {
+  isolation: isolate;
+}
+
+/* ==========================================================
+   SECCIÓN EXTRA
+   ========================================================== */
+.extra {
+  background: #eef2ff;
+  border-radius: var(--radio);
+  padding: 2rem;
+  box-shadow: var(--sombra);
+  margin-block: 3rem;
+}
+
+footer {
+  text-align: center;
+  background: #1e1b4b;
+  color: white;
+  padding-block: 2rem;
+  border-radius: var(--radio) var(--radio) 0 0;
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modelo de Caja (Box Model) en CSS</title>
+    <!-- Enlace al archivo de estilos externo -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="main-title">Comprendiendo el Modelo de Caja</h1>
+      <p class="intro">
+        Todo elemento en una página web se comporta como una
+        <strong>caja</strong>. Esa caja está compuesta por cuatro partes:
+        <em>contenido</em>, <em>padding</em> (relleno), <em>border</em> (borde)
+        y <em>margin</em> (margen).
+      </p>
+    </header>
+
+    <main>
+      <section>
+        <h2>1️⃣ ¿Qué es el Modelo de Caja?</h2>
+        <p>
+          El modelo de caja define cómo se calculan los espacios y tamaños de
+          los elementos. Cada elemento tiene:
+        </p>
+        <ul>
+          <li>
+            <strong>Contenido:</strong> el área donde va el texto o las
+            imágenes.
+          </li>
+          <li>
+            <strong>Padding:</strong> el espacio entre el contenido y el borde.
+          </li>
+          <li>
+            <strong>Borde:</strong> la línea que rodea el contenido y el
+            relleno.
+          </li>
+          <li>
+            <strong>Margen:</strong> el espacio exterior entre la caja y otros
+            elementos.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2️⃣ Ejemplo visual del Box Model</h2>
+        <div class="box-model-example">
+          <p>
+            Este es el <strong>contenido</strong> de la caja. Fíjate en los
+            colores y el espacio alrededor:
+          </p>
+          <ul>
+            <li>🟡 <strong>Padding</strong> → Amarillo</li>
+            <li>🔵 <strong>Border</strong> → Azul</li>
+            <li>🟢 <strong>Margin</strong> → Verde</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>3️⃣ Ajustando el Box Model</h2>
+        <p>
+          Podemos controlar fácilmente el tamaño de cada parte. Por ejemplo,
+          aumentando el <strong>padding</strong> se amplía el espacio interno, y
+          aumentando el <strong>margin</strong> se separa más del resto.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Hecho con ❤️ para aprender el Modelo de Caja en CSS.</p>
+    </footer>
+  </body>
+</html>

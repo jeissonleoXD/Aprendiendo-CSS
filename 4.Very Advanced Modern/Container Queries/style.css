@@ -1,0 +1,286 @@
+/* ==========================================================
+   VARIABLES Y CONFIGURACIÓN GLOBAL
+   ========================================================== */
+:root {
+  --color-primario: #4f46e5;
+  --color-secundario: #818cf8;
+  --color-fondo: #f9fafb;
+  --color-texto: #1f2937;
+  --radio: 14px;
+  --sombra: 0 6px 18px rgba(0, 0, 0, 0.08);
+  --fuente: "Inter", system-ui, sans-serif;
+  --transicion: all 0.35s ease;
+  --max-ancho: 1200px;
+}
+
+/* ==========================================================
+   BASE
+   ========================================================== */
+body {
+  font-family: var(--fuente);
+  margin: 0;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+  font-size: clamp(0.95rem, 1vw + 0.5rem, 1.1rem);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radio);
+}
+
+/* ==========================================================
+   ENCABEZADO
+   ========================================================== */
+header {
+  background: linear-gradient(
+    135deg,
+    var(--color-primario),
+    var(--color-secundario)
+  );
+  color: white;
+  text-align: center;
+  padding: clamp(2rem, 6vw, 4rem) 1rem;
+  border-radius: 0 0 var(--radio) var(--radio);
+  box-shadow: var(--sombra);
+}
+
+header h1 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  margin-bottom: 0.5em;
+}
+
+/* ==========================================================
+   GRID PRINCIPAL DE TARJETAS - CORREGIDO
+   ========================================================== */
+.grid-tarjetas {
+  max-width: var(--max-ancho);
+  margin: auto;
+  padding: 3rem 1.5rem;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  /* ❌ ELIMINADO: container-type: inline-size; (no pertenece aquí) */
+}
+
+/* ✅ NUEVO: Contenedor individual para cada tarjeta */
+.card-container {
+  container-type: inline-size;
+  container-name: card-container;
+}
+
+.card {
+  background: white;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transicion);
+  height: 100%;
+}
+
+.card img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  width: 100%;
+}
+
+.card .info {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card h2 {
+  color: var(--color-primario);
+  font-size: clamp(1.1rem, 1.5vw, 1.4rem);
+  margin-top: 0;
+}
+
+.card p {
+  margin: 0.5rem 0 1.2rem;
+  flex: 1;
+}
+
+.card button {
+  background: var(--color-primario);
+  border: none;
+  color: white;
+  padding: 0.8rem 1.2rem;
+  border-radius: var(--radio);
+  cursor: pointer;
+  transition: var(--transicion);
+  font-weight: 600;
+  align-self: flex-start;
+}
+
+.card button:hover {
+  background: var(--color-secundario);
+  transform: scale(1.05);
+}
+
+/* ==========================================================
+   CONTAINER QUERIES MEJORADAS - CORREGIDAS
+   ========================================================== */
+
+/* 🔹 Celulares pequeños - Layout vertical */
+@container card-container (max-width: 350px) {
+  .card {
+    flex-direction: column;
+  }
+
+  .card .info {
+    padding: 1rem;
+  }
+
+  .card h2 {
+    font-size: 1.1rem;
+  }
+
+  .card p {
+    font-size: 0.9rem;
+  }
+
+  .card button {
+    width: 100%;
+  }
+}
+
+/* 🔹 Tablets y pantallas medianas - Layout horizontal compacto */
+@container card-container (min-width: 351px) and (max-width: 600px) {
+  .card {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .card img {
+    width: 40%;
+    flex-shrink: 0;
+  }
+
+  .card .info {
+    padding: 1.2rem 1.2rem 1.2rem 0;
+  }
+
+  .card h2 {
+    font-size: 1.2rem;
+  }
+}
+
+/* 🔹 Pantallas grandes - Layout horizontal espacioso */
+@container card-container (min-width: 601px) {
+  .card {
+    flex-direction: row;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  .card img {
+    width: 45%;
+    flex-shrink: 0;
+  }
+
+  .card .info {
+    padding: 2rem;
+  }
+
+  .card h2 {
+    font-size: 1.4rem;
+  }
+
+  .card p {
+    font-size: 1.05rem;
+  }
+}
+
+/* ==========================================================
+   EJEMPLOS DE CONTENEDORES VARIABLES
+   ========================================================== */
+.demo-contenedores {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  background: #eef2ff;
+  border-radius: var(--radio);
+  margin: 2rem auto;
+  max-width: var(--max-ancho);
+}
+
+.wrapper {
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: var(--radio);
+  background: white;
+  box-shadow: var(--sombra);
+  container-type: inline-size;
+  container-name: demo-container;
+}
+
+.wrapper.small {
+  width: min(90%, 320px);
+}
+
+.wrapper.medium {
+  width: min(90%, 600px);
+}
+
+.wrapper.large {
+  width: min(95%, 900px);
+}
+
+/* 🔸 Reacciones de las tarjetas según el contenedor demo */
+@container demo-container (max-width: 400px) {
+  .wrapper .card {
+    background: #f0f9ff;
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .wrapper .card h3 {
+    font-size: 1.1rem;
+  }
+}
+
+@container demo-container (min-width: 401px) and (max-width: 700px) {
+  .wrapper .card {
+    background: #e0e7ff;
+    padding: 1.5rem;
+  }
+
+  .wrapper .card h3 {
+    font-size: 1.3rem;
+  }
+}
+
+@container demo-container (min-width: 701px) {
+  .wrapper .card {
+    background: #c7d2fe;
+    padding: 2rem;
+  }
+
+  .wrapper .card h3 {
+    font-size: 1.6rem;
+  }
+
+  .wrapper .card p {
+    font-size: 1.1rem;
+  }
+}
+
+/* ==========================================================
+   PIE DE PÁGINA
+   ========================================================== */
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: #1e1b4b;
+  color: white;
+  border-radius: var(--radio) var(--radio) 0 0;
+  margin-top: 4rem;
+  font-size: 0.95rem;
+}

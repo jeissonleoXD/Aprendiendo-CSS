@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Máscaras y Formas Avanzadas en CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🎭 Máscaras y Formas con CSS</h1>
+      <p>
+        Aprende a recortar elementos con <code>clip-path</code> y
+        <code>mask</code>
+        para lograr diseños únicos, sin necesidad de imágenes o SVG externos.
+      </p>
+    </header>
+
+    <main>
+      <section class="galeria">
+        <div class="tarjeta clip-circulo">
+          <img
+            src="https://picsum.photos/500/500?random=1"
+            alt="Ejemplo clip-path círculo"
+          />
+          <p>clip-path: circle()</p>
+        </div>
+
+        <div class="tarjeta clip-poligono">
+          <img
+            src="https://picsum.photos/500/500?random=2"
+            alt="Ejemplo clip-path polígono"
+          />
+          <p>clip-path: polygon()</p>
+        </div>
+
+        <div class="tarjeta clip-ovalo">
+          <img
+            src="https://picsum.photos/500/500?random=3"
+            alt="Ejemplo clip-path elipse"
+          />
+          <p>clip-path: ellipse()</p>
+        </div>
+
+        <div class="tarjeta mascara">
+          <div class="mascara-imagen"></div>
+          <p>mask-image + gradient</p>
+        </div>
+
+        <div class="tarjeta mascara-texto">
+          <h2>CSS MASK</h2>
+          <p>Usando <code>mask-image</code> para crear efectos tipográficos.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Hecho con 🌀 para dominar máscaras y formas avanzadas en CSS.</p>
+    </footer>
+  </body>
+</html>

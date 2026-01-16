@@ -1,0 +1,203 @@
+/* ==========================================================
+   VARIABLES GLOBALES (CSS CUSTOM PROPERTIES)
+   ========================================================== */
+:root {
+  --primary-color: #3f51b5;
+  --secondary-color: #7986cb;
+  --background-color: #fafafa;
+  --text-color: #333;
+  --border-radius: 10px;
+  --box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s ease;
+  --font-family: "Poppins", sans-serif;
+}
+
+/* ==========================================================
+   ESTILOS GENERALES
+   ========================================================== */
+body {
+  font-family: var(--font-family);
+  margin: 0;
+  background: var(--background-color);
+  color: var(--text-color);
+}
+
+header {
+  text-align: center;
+  background: var(--primary-color);
+  color: #ffffff;
+  padding: 40px 20px;
+  border-radius: 0 0 var(--border-radius) var(--border-radius);
+  box-shadow: var(--box-shadow);
+}
+
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h2 {
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+/* ==========================================================
+   LISTAS PERSONALIZADAS
+   ========================================================== */
+
+/* Lista con iconos personalizados */
+.icon-list {
+  list-style: none;
+  padding: 0;
+}
+
+.icon-list li {
+  position: relative;
+  padding-left: 35px;
+  margin: 12px 0;
+}
+
+.icon-list li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--primary-color);
+  font-weight: bold;
+  font-size: 1.2em;
+  transition: var(--transition);
+}
+
+.icon-list li:hover::before {
+  color: var(--secondary-color);
+  transform: scale(1.2);
+}
+
+/* Lista numerada moderna */
+.numbered-list {
+  counter-reset: item-counter;
+  list-style: none;
+  padding: 0;
+}
+
+.numbered-list li {
+  counter-increment: item-counter;
+  background: #ffffff;
+  box-shadow: var(--box-shadow);
+  padding: 12px 16px;
+  margin: 8px 0;
+  border-radius: var(--border-radius);
+  transition: var(--transition);
+}
+
+.numbered-list li::before {
+  content: counter(item-counter) ".";
+  font-weight: bold;
+  color: var(--primary-color);
+  margin-right: 10px;
+}
+
+.numbered-list li:hover {
+  background: var(--secondary-color);
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+/* ==========================================================
+   TABLAS MODERNAS
+   ========================================================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  overflow: hidden;
+}
+
+thead {
+  background: var(--primary-color);
+  color: #ffffff;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 12px 16px;
+}
+
+tbody tr:nth-child(even) {
+  background: #f3f3f3;
+}
+
+tbody tr:hover {
+  background: var(--secondary-color);
+  color: #ffffff;
+  transition: var(--transition);
+}
+
+/* ==========================================================
+   COMPONENTES BÁSICOS
+   ========================================================== */
+
+/* Botones */
+button {
+  background: var(--primary-color);
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-size: 1rem;
+  box-shadow: var(--box-shadow);
+  transition: var(--transition);
+}
+
+button:hover {
+  background: var(--secondary-color);
+  transform: scale(1.05);
+}
+
+/* Campos de texto */
+input[type="text"] {
+  display: block;
+  width: 90%;
+  padding: 10px 14px;
+  margin: 20px 0;
+  border: 2px solid #cccccc;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+input[type="text"]:focus {
+  border-color: var(--primary-color);
+  outline: none;
+  box-shadow: 0 0 5px var(--primary-color);
+}
+
+/* Checkbox estilizado */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.checkbox-group input[type="checkbox"] {
+  accent-color: var(--primary-color);
+  width: 20px;
+  height: 20px;
+}
+
+/* ==========================================================
+   PIE DE PÁGINA
+   ========================================================== */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  background: #eeeeee;
+  border-radius: var(--border-radius) var(--border-radius) 0 0;
+  margin-top: 50px;
+}

@@ -1,0 +1,139 @@
+/* ===== Estilos generales ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f8fafc;
+  margin: 0;
+  padding: 0;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* ===== Título principal ===== */
+#main-title {
+  background-color: #4a3cda;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* ===== Estructura general ===== */
+header,
+main,
+footer {
+  width: 80%;
+  margin: auto;
+  max-width: 900px;
+}
+
+header .intro {
+  background-color: #eef2ff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+/* ===================================================
+   1️⃣ COLOR DE TEXTO Y FONDO
+   =================================================== */
+.text-color {
+  color: #2b6cb0; /* Azul oscuro para el texto */
+}
+
+.bg-color {
+  background-color: #2b6cb0; /* Fondo azul */
+  color: white; /* Texto blanco */
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* ===================================================
+   2️⃣ TIPOGRAFÍA
+   =================================================== */
+.typography {
+  font-family: "Georgia", serif;
+  font-size: 18px;
+}
+
+.bold-text {
+  font-weight: bold;
+  color: #1a1a66;
+}
+
+.large-text {
+  font-size: 24px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* ===================================================
+   3️⃣ ALINEACIÓN DE TEXTO
+   =================================================== */
+.text-left {
+  text-align: left;
+}
+
+.text-center {
+  text-align: center;
+  background-color: #f0f8ff;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.text-right {
+  text-align: right;
+  background-color: #e8f1ff;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.text-justify {
+  text-align: justify;
+  background-color: #fdfdfd;
+  border-left: 4px solid #4a3cda;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+/* ===================================================
+   4️⃣ DECORACIÓN DEL TEXTO
+   =================================================== */
+.text-underline {
+  text-decoration: underline;
+  color: #00509e;
+}
+
+.text-strike {
+  text-decoration: line-through;
+  color: #d62828;
+}
+
+.no-decoration {
+  text-decoration: none;
+}
+
+.link {
+  text-decoration: none;
+  color: #0077b6;
+  font-weight: bold;
+  border-bottom: 2px solid #0077b6;
+  padding-bottom: 2px;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+.link:hover {
+  color: #023e8a;
+  border-color: #023e8a;
+}
+
+/* ===================================================
+   FOOTER
+   =================================================== */
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  background-color: #e3e3e3;
+  color: #444;
+  border-top: 2px solid #ccc;
+}

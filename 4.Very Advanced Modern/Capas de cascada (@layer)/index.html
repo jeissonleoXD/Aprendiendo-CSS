@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Capas de Cascada con @layer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Capas de Cascada con <code>@layer</code></h1>
+      <p>
+        Organiza y controla la prioridad de tus estilos CSS como un profesional.
+      </p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Ejemplo de capas</h2>
+        <p class="texto">
+          Este párrafo cambia de estilo según la prioridad de cada capa.
+        </p>
+      </section>
+
+      <section class="botones">
+        <h2>Botones con capas jerarquizadas</h2>
+        <button class="btn">Botón Primario</button>
+        <button class="btn secundario">Botón Secundario</button>
+      </section>
+
+      <section class="tarjetas">
+        <h2>Componentes modulares con @layer</h2>
+        <div class="card">
+          <h3>Componente 1</h3>
+          <p>
+            Estilos base, luego diseño del componente, y finalmente ajustes del
+            tema.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Componente 2</h3>
+          <p>
+            La prioridad de las capas controla los conflictos de forma limpia y
+            mantenible.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Hecho con 💙 explorando las capas de cascada en CSS moderno.</p>
+    </footer>
+  </body>
+</html>
