@@ -53,16 +53,14 @@ h2 {
 }
 
 .icon-list li {
-  position: relative;
-  padding-left: 35px;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
   margin: 12px 0;
 }
 
 .icon-list li::before {
   content: "✔";
-  position: absolute;
-  left: 0;
-  top: 0;
   color: var(--primary-color);
   font-weight: bold;
   font-size: 1.2em;

@@ -41,7 +41,7 @@ h2 {
   display: flex; /* Activa Flexbox */
   gap: 10px;
   border: 2px dashed #90caf9;
-  padding: 15px;
+  padding: 10px;
   background-color: #e3f2fd;
 }
 
@@ -73,7 +73,6 @@ h2 {
 
 .columna {
   flex-direction: column;
-  max-width: 200px;
 }
 
 /* ==========================================================
@@ -99,21 +98,21 @@ h2 {
 .sidebar {
   background-color: #81c784;
   flex: 1; /* Ocupa una fracción del espacio */
-  padding: 15px;
+  padding: 10px;
   border-radius: 8px;
 }
 
 .contenido {
   background-color: #fff59d;
   flex: 2; /* Ocupa el doble del espacio que los otros */
-  padding: 15px;
+  padding: 10px;
   border-radius: 8px;
 }
 
 .extra {
   background-color: #ba68c8;
   flex: 1;
-  padding: 15px;
+  padding: 10px;
   border-radius: 8px;
 }
 

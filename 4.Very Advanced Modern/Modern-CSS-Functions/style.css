@@ -39,7 +39,6 @@ header {
 main {
   max-inline-size: 1200px;
   margin-inline: auto;
-  padding-block: 3rem;
   padding-inline: 1.5rem;
 }
 

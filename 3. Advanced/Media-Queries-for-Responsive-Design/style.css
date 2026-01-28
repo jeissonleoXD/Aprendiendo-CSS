@@ -35,7 +35,9 @@ section {
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
 }
 
-h1,
+h1 {
+  color: #fff;
+}
 h2 {
   color: #1565c0;
 }

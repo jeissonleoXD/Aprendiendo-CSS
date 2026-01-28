@@ -1,6 +1,10 @@
 /* ==========================================================
-   GRID LAYOUT: Diseño bidimensional moderno
+   CONFIGURACIÓN GLOBAL
    ========================================================== */
+
+* {
+  box-sizing: border-box;
+}
 
 body {
   font-family: "Segoe UI", sans-serif;
@@ -8,6 +12,7 @@ body {
   background-color: #f9f9f9;
   color: #333;
   line-height: 1.6;
+  overflow-x: hidden;
 }
 
 header {
@@ -37,9 +42,10 @@ h2 {
 /* ==========================================================
    1️⃣ GRID BÁSICO
    ========================================================== */
+
 .contenedor-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+  grid-template-columns: repeat(3, minmax(80px, 1fr));
   gap: 10px;
   background-color: #ede7f6;
   padding: 10px;
@@ -57,10 +63,14 @@ h2 {
 /* ==========================================================
    2️⃣ CONTROL DE FILAS Y COLUMNAS
    ========================================================== */
+
 .cuadricula {
   display: grid;
-  grid-template-columns: 100px 200px 1fr;
-  grid-template-rows: 100px 50px;
+  grid-template-columns:
+    minmax(60px, 100px)
+    minmax(120px, 200px)
+    1fr;
+  grid-template-rows: auto auto;
   gap: 10px;
   background-color: #d1c4e9;
   padding: 10px;
@@ -69,13 +79,17 @@ h2 {
 /* ==========================================================
    3️⃣ POSICIONAMIENTO CON GRID AREA
    ========================================================== */
+
 .layout {
   display: grid;
   grid-template-areas:
     "cabecera cabecera cabecera"
     "menu principal extra"
     "pie pie pie";
-  grid-template-columns: 200px 1fr 200px;
+  grid-template-columns:
+    minmax(120px, 200px)
+    1fr
+    minmax(120px, 200px);
   grid-template-rows: auto 1fr auto;
   gap: 10px;
   background-color: #ede7f6;
@@ -86,18 +100,22 @@ h2 {
   grid-area: cabecera;
   background: #7e57c2;
 }
+
 .menu {
   grid-area: menu;
   background: #9575cd;
 }
+
 .principal {
   grid-area: principal;
   background: #b39ddb;
 }
+
 .extra {
   grid-area: extra;
   background: #9575cd;
 }
+
 .pie {
   grid-area: pie;
   background: #7e57c2;
@@ -111,8 +129,9 @@ h2 {
 }
 
 /* ==========================================================
-   4️⃣ GRID ADAPTABLE (auto-fit + minmax)
+   4️⃣ GRID ADAPTABLE
    ========================================================== */
+
 .galeria {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
@@ -136,8 +155,28 @@ h2 {
 }
 
 /* ==========================================================
+   📱 AJUSTE FINO SOLO PARA MÓVILES
+   ========================================================== */
+
+@media (max-width: 480px) {
+  .layout {
+    grid-template-columns:
+      minmax(80px, 110px)
+      1fr
+      minmax(80px, 110px);
+    gap: 8px;
+  }
+
+  .layout > * {
+    padding: 14px;
+    font-size: 0.9rem;
+  }
+}
+
+/* ==========================================================
    PIE DE PÁGINA
    ========================================================== */
+
 footer {
   background-color: #eee;
   text-align: center;

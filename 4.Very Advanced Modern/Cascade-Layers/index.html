@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cascade Layers with @layer</title>
+
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ======================================================
+         ENCABEZADO PRINCIPAL
+         ====================================================== -->
+    <header>
+      <h1>Cascade Layers with <code>@layer</code></h1>
+      <p>
+        Organiza y controla la prioridad de tus estilos CSS de forma clara,
+        escalable y profesional.
+      </p>
+    </header>
+
+    <main>
+      <!-- ======================================================
+           EJEMPLO DE TEXTO AFECTADO POR CAPAS
+           ====================================================== -->
+      <section>
+        <h2>Layer example</h2>
+        <p class="text-block text-muted">
+          Este párrafo cambia de estilo según la prioridad definida en cada capa
+          de la cascada.
+        </p>
+      </section>
+
+      <!-- ======================================================
+           BOTONES CON JERARQUÍA DE CAPAS
+           ====================================================== -->
+      <section class="buttons">
+        <h2>Buttons with layered styles</h2>
+
+        <button class="button">Primary button</button>
+        <button class="button button--secondary">Secondary button</button>
+      </section>
+
+      <!-- ======================================================
+           COMPONENTES MODULARES
+           ====================================================== -->
+      <section class="card-grid">
+        <h2>Modular components with @layer</h2>
+
+        <div class="card">
+          <h3>Component 1</h3>
+          <p>
+            Primero se aplican los estilos base, luego los del componente y,
+            finalmente, los ajustes del tema.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Component 2</h3>
+          <p>
+            La jerarquía de capas permite resolver conflictos de estilos de
+            forma limpia y mantenible.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================================================
+         PIE DE PÁGINA
+         ====================================================== -->
+    <footer>
+      <p>Hecho con 💙 explorando las capas de la cascada en CSS moderno.</p>
+    </footer>
+  </body>
+</html>

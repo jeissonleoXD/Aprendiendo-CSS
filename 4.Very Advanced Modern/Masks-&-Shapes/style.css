@@ -109,6 +109,7 @@ header h1 {
   mask-image: radial-gradient(circle at center, black 60%, transparent 100%);
   mask-repeat: no-repeat;
   mask-size: cover;
+  z-index: 1;
 }
 
 /* ==========================================================
@@ -156,6 +157,7 @@ header h1 {
   font-size: 0.95rem;
   color: var(--color-primario);
   font-weight: 600;
+  z-index: 2;
 }
 
 footer {

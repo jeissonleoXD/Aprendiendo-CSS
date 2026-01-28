@@ -31,6 +31,10 @@ body {
   padding: 2rem;
 }
 
+ul,
+ol {
+  padding-left: 1.5rem;
+}
 /* ======================================================
    CABECERA
    ====================================================== */
@@ -76,6 +80,7 @@ section:hover {
   border-radius: var(--radio);
   cursor: pointer;
   transition: var(--trans);
+  margin-top: 1rem;
 }
 
 .boton:hover {
@@ -93,6 +98,7 @@ section:hover {
   background: linear-gradient(145deg, #ffffff, #f3f4f6);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
   transition: var(--trans);
+  margin-top: 1rem;
 }
 
 .card:hover {

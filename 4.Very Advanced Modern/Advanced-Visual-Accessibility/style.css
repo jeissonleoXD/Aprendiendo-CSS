@@ -1,0 +1,169 @@
+/* ==========================================================
+   VARIABLES GLOBALES Y CONFIGURACIÓN BASE
+   ========================================================== */
+:root {
+  /* Paleta de colores principal */
+  --background-color: #f8fafc;
+  --text-color: #1e293b;
+  --accent-color: #2563eb;
+  --accent-color-light: #3b82f6;
+  --border-color: rgba(0, 0, 0, 0.08);
+
+  /* Diseño y animaciones */
+  --transition-base: all 0.4s ease;
+  --border-radius: 1rem;
+  --box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --glass-bg: rgba(255, 255, 255, 0.6);
+
+  /* Tipografía global */
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* ==========================================================
+   ESTILOS BASE GENERALES
+   ========================================================== */
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  margin: 0;
+  transition: var(--transition-base);
+}
+
+/* ==========================================================
+   ENCABEZADO PRINCIPAL
+   ========================================================== */
+header {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  background: linear-gradient(
+    135deg,
+    var(--accent-color),
+    var(--accent-color-light)
+  );
+  color: #ffffff;
+  border-radius: 0 0 var(--border-radius) var(--border-radius);
+}
+
+header h1 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  margin-bottom: 0.5rem;
+}
+
+/* ==========================================================
+   CONTENIDO PRINCIPAL
+   ========================================================== */
+main {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+/* ==========================================================
+   TARJETA PRINCIPAL (GLASSMORPHISM)
+   ========================================================== */
+.card {
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  max-width: 400px;
+  padding: 2rem;
+  text-align: center;
+  transition: var(--transition-base);
+}
+
+.card h2 {
+  color: var(--accent-color);
+  margin-bottom: 1rem;
+}
+
+/* ==========================================================
+   BOTÓN PRINCIPAL
+   ========================================================== */
+.button {
+  background-color: var(--accent-color);
+  color: #ffffff;
+  border: none;
+  padding: 0.9rem 1.5rem;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.button:hover {
+  transform: scale(1.1);
+}
+
+/* ==========================================================
+   ACCESIBILIDAD VISUAL AVANZADA
+   ========================================================== */
+
+/* 🌓 prefers-color-scheme: adaptación automática a modo oscuro */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background-color: #0f172a;
+    --text-color: #f1f5f9;
+    --accent-color: #38bdf8;
+    --accent-color-light: #60a5fa;
+    --glass-bg: rgba(30, 41, 59, 0.7);
+  }
+
+  body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+  }
+
+  .card {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  }
+
+  footer {
+    background-color: #1e293b;
+  }
+}
+
+/* 🚫 prefers-reduced-motion: respeta usuarios sensibles al movimiento */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* 🌫 prefers-reduced-transparency: elimina transparencias */
+@media (prefers-reduced-transparency: reduce) {
+  .card {
+    background-color: #ffffff !important;
+    backdrop-filter: none !important;
+  }
+}
+
+/* 🖍 forced-colors: soporte para alto contraste (Windows) */
+@media (forced-colors: active) {
+  * {
+    forced-color-adjust: none;
+    background: Canvas;
+    color: CanvasText;
+    border-color: CanvasText;
+  }
+
+  .button {
+    background: Highlight;
+    color: HighlightText;
+  }
+}
+
+/* ==========================================================
+   PIE DE PÁGINA
+   ========================================================== */
+footer {
+  background-color: #1e1b4b;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: var(--border-radius) var(--border-radius) 0 0;
+  font-size: 0.9rem;
+}

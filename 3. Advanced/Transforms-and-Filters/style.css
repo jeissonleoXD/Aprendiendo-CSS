@@ -25,7 +25,9 @@ main {
   padding: 30px;
 }
 
-h1,
+h1 {
+  color: #fff;
+}
 h2 {
   color: #0d47a1;
 }
@@ -67,7 +69,9 @@ h2 {
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
   cursor: pointer;
   background-color: #64b5f6;
-  transition: transform 0.5s ease, background-color 0.5s ease;
+  transition:
+    transform 0.5s ease,
+    background-color 0.5s ease;
 }
 
 /* ----- 1️⃣ Rotación ----- */

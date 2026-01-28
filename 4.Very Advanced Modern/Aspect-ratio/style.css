@@ -1,0 +1,173 @@
+/* ==========================================================
+   CONFIGURACIÓN GLOBAL
+   ========================================================== */
+:root {
+  /* Paleta de colores */
+  --background-color: #f8fafc;
+  --primary-color: #2563eb;
+  --secondary-color: #60a5fa;
+  --text-color: #1e293b;
+
+  /* Diseño */
+  --border-radius: 16px;
+  --box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --transition-base: all 0.35s ease;
+}
+
+/* Reset básico y modelo de caja consistente */
+* {
+  box-sizing: border-box;
+}
+
+/* ==========================================================
+   ESTILOS BASE
+   ========================================================== */
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  margin: 0;
+  line-height: 1.6;
+  font-size: clamp(0.95rem, 1vw + 0.4rem, 1.1rem);
+}
+
+/* ==========================================================
+   ENCABEZADO
+   ========================================================== */
+header {
+  text-align: center;
+  padding-block: 3rem;
+  background: linear-gradient(
+    135deg,
+    var(--primary-color),
+    var(--secondary-color)
+  );
+  color: #ffffff;
+  border-radius: 0 0 var(--border-radius) var(--border-radius);
+  box-shadow: var(--box-shadow);
+}
+
+/* ==========================================================
+   CONTENIDO PRINCIPAL
+   ========================================================== */
+main {
+  max-inline-size: 1200px;
+  margin-inline: auto;
+  padding-block: 2rem;
+  padding-inline: 2rem;
+}
+
+h2 {
+  text-align: center;
+  margin-block: 2rem 1rem;
+}
+
+/* ==========================================================
+   GRID DE TARJETAS CON DIFERENTES ASPECT RATIOS
+   ========================================================== */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 2rem;
+  margin-block: 3rem;
+}
+
+/* ==========================================================
+   TARJETA BASE
+   ========================================================== */
+.card {
+  position: relative;
+  background-color: #ffffff;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: var(--primary-color);
+  transition: var(--transition-base);
+  overflow: hidden;
+}
+
+.card:hover {
+  background-color: #eff6ff;
+  transform: scale(1.03);
+}
+
+/* ==========================================================
+   RELACIONES DE ASPECTO
+   ========================================================== */
+.ratio-1-1 {
+  aspect-ratio: 1 / 1;
+} /* Cuadrado perfecto */
+
+.ratio-16-9 {
+  aspect-ratio: 16 / 9;
+} /* Pantalla ancha (video) */
+
+.ratio-4-3 {
+  aspect-ratio: 4 / 3;
+} /* Televisión clásica */
+
+.ratio-3-2 {
+  aspect-ratio: 3 / 2;
+} /* Fotografía estándar */
+
+.ratio-21-9 {
+  aspect-ratio: 21 / 9;
+} /* Ultra wide */
+
+/* Etiqueta interna de la tarjeta */
+.card span {
+  font-size: 1.4rem;
+  background-color: rgba(255, 255, 255, 0.7);
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius);
+  backdrop-filter: blur(8px);
+}
+
+/* ==========================================================
+   VIDEO EMBEBIDO RESPONSIVE
+   ========================================================== */
+.video-wrapper {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  margin-block: 2rem;
+}
+
+.video-wrapper iframe {
+  inline-size: 100%;
+  block-size: 100%;
+  border: none;
+}
+
+/* ==========================================================
+   RESPONSIVE
+   ========================================================== */
+@media (max-width: 768px) {
+  .card-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+
+  header {
+    padding-inline: 1.25rem;
+  }
+  main {
+    padding-block: 1.25rem;
+  }
+  footer {
+    padding-inline: 1.25rem;
+  }
+}
+
+/* ==========================================================
+   PIE DE PÁGINA
+   ========================================================== */
+footer {
+  text-align: center;
+  background-color: #e0e7ff;
+  padding-block: 2rem;
+  border-radius: var(--border-radius) var(--border-radius) 0 0;
+}

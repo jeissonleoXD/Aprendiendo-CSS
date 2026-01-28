@@ -43,7 +43,7 @@ header {
 main {
   max-inline-size: 1000px;
   margin-inline: auto;
-  padding-block: 3rem;
+  padding-block: 2rem;
   padding-inline: 1.5rem;
 }
 
@@ -131,6 +131,12 @@ button:hover {
 
   .sidebar {
     inline-size: auto;
+  }
+  button {
+    display: block;
+    width: 100%;
+    margin-block: 0.5rem;
+    margin-inline: 0;
   }
 }
 
